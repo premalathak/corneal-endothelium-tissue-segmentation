@@ -1,0 +1,34 @@
+# C2 Classical Models Hyperparameter Search Grid v002 (Validation Only, Non-Redundant)
+# Research use only.
+
+project:
+  seed: 42
+  protocol_config: "configs\\protocol_v001.yaml"
+
+artifact_mask:
+  enabled: true
+  dark_border_thresh: 12
+  glare_min_intensity: 175.0
+  glare_smooth_sigma: 4.0
+  morph_close_radius: 3
+  min_roi_fraction: 0.05
+
+m01_search:
+  ridge_type: ["sato", "frangi"]
+  gaussian_smooth_sigma: [1.0]
+  sato_sigmas: [[1.0, 2.0, 3.0]]
+  weight_ridge: [0.30, 0.45]
+  min_peak_distance_px: [9, 11, 13]
+  peak_threshold_rel: [0.15]
+  compactness: 0.01
+  watershed_line: true
+
+m02_search:
+  gaussian_smooth_sigma: [1.0]
+  adaptive_block_size: [21, 25, 31]
+  adaptive_offset: [-2.0, -5.0]
+  morph_kernel_size: [3]
+  min_peak_distance_px: [9, 11]
+  peak_threshold_rel: [0.15]
+  compactness: 0.01
+  watershed_line: true

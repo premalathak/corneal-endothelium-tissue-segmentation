@@ -1,0 +1,59 @@
+run_id: c2_20261217T044337Z_3b88da75
+seed: 42
+tuned_on: val_only
+artifact_mask:
+  enabled: true
+  dark_border_thresh: 12
+  glare_min_intensity: 175.0
+  glare_smooth_sigma: 4.0
+  morph_close_radius: 3
+  min_roi_fraction: 0.05
+M01_Ridge_Watershed:
+  params:
+    ridge_type: frangi
+    gaussian_smooth_sigma: 1.0
+    sato_sigmas:
+    - 1.0
+    - 2.0
+    - 3.0
+    weight_ridge: 0.3
+    min_peak_distance_px: 9
+    peak_threshold_rel: 0.15
+    compactness: 0.01
+    watershed_line: true
+  val_tune_summary:
+    model: M01_Ridge_Watershed
+    trial_idx: '7'
+    n_total: '57'
+    n_orig_valid: '40'
+    n_both_valid: '40'
+    n_all3_std: '2'
+    pct_all3_std_of_orig_valid: '5.0'
+    n_ecd_std: '9'
+    n_cv_std: '5'
+    n_hex_std: '17'
+    mean_norm_err_std: '4.309221'
+    mean_runtime_sec: '0.27294'
+M02_Adaptive_Watershed:
+  params:
+    gaussian_smooth_sigma: 1.0
+    adaptive_block_size: 31
+    adaptive_offset: -2.0
+    morph_kernel_size: 3
+    min_peak_distance_px: 9
+    peak_threshold_rel: 0.15
+    compactness: 0.01
+    watershed_line: true
+  val_tune_summary:
+    model: M02_Adaptive_Watershed
+    trial_idx: 9
+    n_total: 57
+    n_orig_valid: 40
+    n_both_valid: 40
+    n_all3_std: 3
+    pct_all3_std_of_orig_valid: 7.5
+    n_ecd_std: 12
+    n_cv_std: 7
+    n_hex_std: 11
+    mean_norm_err_std: 4.758811
+    mean_runtime_sec: 0.16468

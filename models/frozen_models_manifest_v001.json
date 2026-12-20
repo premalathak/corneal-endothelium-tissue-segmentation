@@ -1,0 +1,423 @@
+{
+  "run_id": "c5_20261219T041002Z_12aa3e4e",
+  "frozen_at_utc": "2026-12-19T04:10:03.863551+00:00",
+  "disclaimer": "Research use only",
+  "configs_sha256": {
+    "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\configs\\protocol_v001.yaml": "17d196b24d8b455392674af7f802888a76436349850f18dcef8e8098c8caf148",
+    "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\configs\\classical_frozen_v001.yaml": "9fcb6398dbe759661913c6f5cea3e3c98b166753f4eeb66ddd3e77680bc0dd43",
+    "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\configs\\c3_deep_models_v003.yaml": "aeec3120a737f96879bf5b671a69adf839b5f163a13b5fc88645b65253c2cf45",
+    "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\configs\\c4_hybrid_models_v001.yaml": "fe8b675b6d7373658cd4a2e3fba1d7f8735ebd161bfa5e6ba9a20c1600cb8aaa",
+    "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\configs\\h03_frozen_v001.yaml": "69be0eb7630d18e2647cf41b060e135bb4109b0e65ee68e2cb347632b26ca3a8"
+  },
+  "splits_sha256": {
+    "train": "4670e69ec5a23c8395eecfaa35b1589b5c9e99d451bcf8de9f2fd31ced44865f",
+    "val": "11f55d75430a6e5629c473ece8c2eedeb3a86a2486328c1c850cb60cb519e5f2",
+    "test": "6b284f917598ee8e4064392d9bcc663459ba48875ad6b34eacdb5b895fa10316"
+  },
+  "models": {
+    "M01_Ridge_Watershed": {
+      "model_id": "M01_Ridge_Watershed",
+      "train_val_csv": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\tables\\c2_M01_Ridge_Watershed_train_val_v001.csv",
+      "train_val_csv_sha256": "22403971642f688f9912d95c2cd00290269ea124374cd287ac50370b424cd37e",
+      "family": "Classical",
+      "param_count": 0,
+      "total_ckpt_bytes": 0,
+      "config_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\configs\\classical_frozen_v001.yaml",
+      "config_sha256": "9fcb6398dbe759661913c6f5cea3e3c98b166753f4eeb66ddd3e77680bc0dd43",
+      "params": {
+        "ridge_type": "frangi",
+        "gaussian_smooth_sigma": 1.0,
+        "sato_sigmas": [
+          1.0,
+          2.0,
+          3.0
+        ],
+        "weight_ridge": 0.3,
+        "min_peak_distance_px": 9,
+        "peak_threshold_rel": 0.15,
+        "compactness": 0.01,
+        "watershed_line": true
+      },
+      "checkpoints": [],
+      "uncertainty_available": false,
+      "uncertainty_method": "None (evidence response map only)"
+    },
+    "M02_Adaptive_Watershed": {
+      "model_id": "M02_Adaptive_Watershed",
+      "train_val_csv": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\tables\\c2_M02_Adaptive_Watershed_train_val_v001.csv",
+      "train_val_csv_sha256": "95f0669f848b49bc6a61cc1b2143347d7a70c98809e2036a1393c97558f2a02f",
+      "family": "Classical",
+      "param_count": 0,
+      "total_ckpt_bytes": 0,
+      "config_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\configs\\classical_frozen_v001.yaml",
+      "config_sha256": "9fcb6398dbe759661913c6f5cea3e3c98b166753f4eeb66ddd3e77680bc0dd43",
+      "params": {
+        "gaussian_smooth_sigma": 1.0,
+        "adaptive_block_size": 31,
+        "adaptive_offset": -2.0,
+        "morph_kernel_size": 3,
+        "min_peak_distance_px": 9,
+        "peak_threshold_rel": 0.15,
+        "compactness": 0.01,
+        "watershed_line": true
+      },
+      "checkpoints": [],
+      "uncertainty_available": false,
+      "uncertainty_method": "None (evidence response map only)"
+    },
+    "M03_UNet": {
+      "model_id": "M03_UNet",
+      "train_val_csv": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\tables\\c3_M03_UNet_train_val_v001.csv",
+      "train_val_csv_sha256": "a30b8ac6c10c69f27c9fee142352bf05d0fc5b37305b0d1757963d42818bd2ba",
+      "family": "Deep",
+      "param_count": 487747,
+      "total_ckpt_bytes": 5957670,
+      "registry_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M03_UNet_registry_v001.json",
+      "registry_sha256": "2fd6d4ec06f8913f57f843c83a166948ce17d19364256178014f6554aa50d446",
+      "checkpoints": [
+        {
+          "seed": 42,
+          "best_epoch": 20,
+          "best_val_dice": 0.66539,
+          "param_count": 487747,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M03_UNet_seed42_best.pt",
+          "file_size_bytes": 1985830,
+          "sha256": "b8ceda2d5c7e1683594a06d71fa60687f72454bec2209aff0f0ff528085a1d2e"
+        },
+        {
+          "seed": 101,
+          "best_epoch": 20,
+          "best_val_dice": 0.67837,
+          "param_count": 487747,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M03_UNet_seed101_best.pt",
+          "file_size_bytes": 1985920,
+          "sha256": "8eed786092347da7a7927ddc182e5ad0306b78b9396dcf3a549b8cf406a31187"
+        },
+        {
+          "seed": 202,
+          "best_epoch": 18,
+          "best_val_dice": 0.66664,
+          "param_count": 487747,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M03_UNet_seed202_best.pt",
+          "file_size_bytes": 1985920,
+          "sha256": "220c4ea2ae3fd17626a68550117c7b836708db59c22c207c1c739171f3870faf"
+        }
+      ],
+      "uncertainty_available": true,
+      "uncertainty_method": "3-seed ensemble mean class std + per-cell mean interior probability"
+    },
+    "M04_ResUNet": {
+      "model_id": "M04_ResUNet",
+      "train_val_csv": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\tables\\c3_M04_ResUNet_train_val_v001.csv",
+      "train_val_csv_sha256": "a2014fd6f34cfd6f428fda76333be2f15929a0abb0c26be676175e9f41d3a323",
+      "family": "Deep",
+      "param_count": 514643,
+      "total_ckpt_bytes": 6286319,
+      "registry_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M04_ResUNet_registry_v001.json",
+      "registry_sha256": "4b73efbf300c310fda73ba78b339b510c7005949eb8d7f2b0ac61b99cf670628",
+      "checkpoints": [
+        {
+          "seed": 42,
+          "best_epoch": 14,
+          "best_val_dice": 0.66869,
+          "param_count": 514643,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M04_ResUNet_seed42_best.pt",
+          "file_size_bytes": 2095375,
+          "sha256": "2ad6030087e4966795c313db8bf44dbe4f5fa53615a859841e41cd0525c469ca"
+        },
+        {
+          "seed": 101,
+          "best_epoch": 20,
+          "best_val_dice": 0.69665,
+          "param_count": 514643,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M04_ResUNet_seed101_best.pt",
+          "file_size_bytes": 2095472,
+          "sha256": "1fc36993c08f58897c5a43d8b5570f156a8fa2cd1af5c12ffe5e5a9cadd93d0a"
+        },
+        {
+          "seed": 202,
+          "best_epoch": 18,
+          "best_val_dice": 0.67754,
+          "param_count": 514643,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M04_ResUNet_seed202_best.pt",
+          "file_size_bytes": 2095472,
+          "sha256": "d5be5e9640522516ea6f331b8801189fc4fe049a803b67d42c1b11373dbf3b25"
+        }
+      ],
+      "uncertainty_available": true,
+      "uncertainty_method": "3-seed ensemble mean class std + per-cell mean interior probability"
+    },
+    "M05_AttentionUNet": {
+      "model_id": "M05_AttentionUNet",
+      "train_val_csv": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\tables\\c3_M05_AttentionUNet_train_val_v001.csv",
+      "train_val_csv_sha256": "dd30df3653b3864237ef5542d63a29dc2cc861af1d98f416c0ec87bd3e34ce0e",
+      "family": "Deep",
+      "param_count": 496094,
+      "total_ckpt_bytes": 6105126,
+      "registry_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M05_AttentionUNet_registry_v001.json",
+      "registry_sha256": "13996a4836097fd6d1f43c7d6403565b7800ba9165b2b10d161eb775900ab64c",
+      "checkpoints": [
+        {
+          "seed": 42,
+          "best_epoch": 20,
+          "best_val_dice": 0.64273,
+          "param_count": 496094,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M05_AttentionUNet_seed42_best.pt",
+          "file_size_bytes": 2034954,
+          "sha256": "7976c8c4a8fa9b3ef9080111cc72da5cefe0616b3880da522a3809c8e5f2ffa1"
+        },
+        {
+          "seed": 101,
+          "best_epoch": 20,
+          "best_val_dice": 0.66078,
+          "param_count": 496094,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M05_AttentionUNet_seed101_best.pt",
+          "file_size_bytes": 2035086,
+          "sha256": "ab7479cf9a0ad42eafd2eae2c71d5bb0e3a072cdc8a423d09d1d71c871d34c00"
+        },
+        {
+          "seed": 202,
+          "best_epoch": 18,
+          "best_val_dice": 0.6612,
+          "param_count": 496094,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M05_AttentionUNet_seed202_best.pt",
+          "file_size_bytes": 2035086,
+          "sha256": "6482ae60369e05afb272fa2ed28148ff68ac5dffa9c2fb08feda138fc2a678b2"
+        }
+      ],
+      "uncertainty_available": true,
+      "uncertainty_method": "3-seed ensemble mean class std + per-cell mean interior probability"
+    },
+    "M06_UNetPlusPlus": {
+      "model_id": "M06_UNetPlusPlus",
+      "train_val_csv": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\tables\\c3_M06_UNetPlusPlus_train_val_v001.csv",
+      "train_val_csv_sha256": "698f75fd19d0bba0189bfa98b8aa725f1b3262576c578c120b0bdf90f4503cd1",
+      "family": "Deep",
+      "param_count": 428515,
+      "total_ckpt_bytes": 5286072,
+      "registry_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M06_UNetPlusPlus_registry_v001.json",
+      "registry_sha256": "ae45f430f00f5ed91be9aa0e12ddd701fbc66e5b807bf142e04c3c060c873a58",
+      "checkpoints": [
+        {
+          "seed": 42,
+          "best_epoch": 17,
+          "best_val_dice": 0.67434,
+          "param_count": 428515,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M06_UNetPlusPlus_seed42_best.pt",
+          "file_size_bytes": 1761940,
+          "sha256": "a9b88105c75928bea922e87ef29514340515bcd5e16f1221abfeed98a7094d6b"
+        },
+        {
+          "seed": 101,
+          "best_epoch": 20,
+          "best_val_dice": 0.69098,
+          "param_count": 428515,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M06_UNetPlusPlus_seed101_best.pt",
+          "file_size_bytes": 1762066,
+          "sha256": "b419f22fe2dd457eb8256225caf29bccf784a687d6ee9d8a952b2f4725bb7a1d"
+        },
+        {
+          "seed": 202,
+          "best_epoch": 13,
+          "best_val_dice": 0.6791,
+          "param_count": 428515,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M06_UNetPlusPlus_seed202_best.pt",
+          "file_size_bytes": 1762066,
+          "sha256": "86b7b7fbc5fe5fde978b086af9628bd278133a17dda5c129c9f3d62e99839504"
+        }
+      ],
+      "uncertainty_available": true,
+      "uncertainty_method": "3-seed ensemble mean class std + per-cell mean interior probability"
+    },
+    "M07_FPN": {
+      "model_id": "M07_FPN",
+      "train_val_csv": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\tables\\c3_M07_FPN_train_val_v001.csv",
+      "train_val_csv_sha256": "f805edb629f80bbeaaffa63fe01e855472e5985344db464c0a082f0ec5e8d95e",
+      "family": "Deep",
+      "param_count": 2813699,
+      "total_ckpt_bytes": 34554766,
+      "registry_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M07_FPN_registry_v001.json",
+      "registry_sha256": "e3a8f570b17d7075e47eb5324afed9ec6df3adefe3bef5fb11e1aabe071e815a",
+      "checkpoints": [
+        {
+          "seed": 42,
+          "best_epoch": 13,
+          "best_val_dice": 0.643,
+          "param_count": 2813699,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M07_FPN_seed42_best.pt",
+          "file_size_bytes": 11518024,
+          "sha256": "fbc0e11b51a5de979a2997fed1f2b4ef5920cbe4e1d71ed4d5c4eec75aeda89a"
+        },
+        {
+          "seed": 101,
+          "best_epoch": 12,
+          "best_val_dice": 0.65185,
+          "param_count": 2813699,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M07_FPN_seed101_best.pt",
+          "file_size_bytes": 11518371,
+          "sha256": "9fdf06052ab8be97906bc5ac74888fd69b6f6ad5832be733397103af32a9c295"
+        },
+        {
+          "seed": 202,
+          "best_epoch": 20,
+          "best_val_dice": 0.64459,
+          "param_count": 2813699,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M07_FPN_seed202_best.pt",
+          "file_size_bytes": 11518371,
+          "sha256": "d590f2748884e1dcd397c0ff69b9ca2324124da858bb2956baacd33f987f99d0"
+        }
+      ],
+      "uncertainty_available": true,
+      "uncertainty_method": "3-seed ensemble mean class std + per-cell mean interior probability"
+    },
+    "M08_LightUNet": {
+      "model_id": "M08_LightUNet",
+      "train_val_csv": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\tables\\c3_M08_LightUNet_train_val_v001.csv",
+      "train_val_csv_sha256": "d8c4263f69f9ac64a609cfd76a2700e7f17c392e06e62e214d981a44cc27c290",
+      "family": "Deep",
+      "param_count": 274659,
+      "total_ckpt_bytes": 3397164,
+      "registry_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M08_LightUNet_registry_v001.json",
+      "registry_sha256": "056e725ba8716e564408fc6e10fb922e508ef7115a954b1895b90555176137b6",
+      "checkpoints": [
+        {
+          "seed": 42,
+          "best_epoch": 20,
+          "best_val_dice": 0.6527,
+          "param_count": 274659,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M08_LightUNet_seed42_best.pt",
+          "file_size_bytes": 1132328,
+          "sha256": "f451d455cf9f6c10024986786caece0df138f0df091e2cd9322909d8a3e486f3"
+        },
+        {
+          "seed": 101,
+          "best_epoch": 20,
+          "best_val_dice": 0.69718,
+          "param_count": 274659,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M08_LightUNet_seed101_best.pt",
+          "file_size_bytes": 1132418,
+          "sha256": "8fdc715b1c010c150bb193b2b30ac58206160ab7fc3b0aac6a7ffd16446c3e23"
+        },
+        {
+          "seed": 202,
+          "best_epoch": 18,
+          "best_val_dice": 0.67743,
+          "param_count": 274659,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M08_LightUNet_seed202_best.pt",
+          "file_size_bytes": 1132418,
+          "sha256": "e40af1186286e1f07e438ebaaa7a943b87990621fdea1015fb8062c1fa26b0e4"
+        }
+      ],
+      "uncertainty_available": true,
+      "uncertainty_method": "3-seed ensemble mean class std + per-cell mean interior probability"
+    },
+    "H01_Ensemble_Fusion": {
+      "model_id": "H01_Ensemble_Fusion",
+      "train_val_csv": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\tables\\c4_H01_Ensemble_Fusion_train_val_v001.csv",
+      "train_val_csv_sha256": "9434e61f2c17af65a8e4a256c5788372f0cb111c89b0108884651bd5a26ebd96",
+      "family": "Hybrid",
+      "param_count": 1277049,
+      "total_ckpt_bytes": 15641153,
+      "registry_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\H01_Ensemble_Fusion_registry_v001.json",
+      "registry_sha256": "71d6e22f69f9e078687141e96ba9f27c57ad5e97d967a01ac24166fd42a1ed4b",
+      "checkpoints": [],
+      "uncertainty_available": true,
+      "uncertainty_method": "3-model (9-ckpt) inter-model + seed probability variance"
+    },
+    "H02_DualHead_ResUNet": {
+      "model_id": "H02_DualHead_ResUNet",
+      "train_val_csv": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\tables\\c4_H02_DualHead_ResUNet_train_val_v001.csv",
+      "train_val_csv_sha256": "e2eddb3b81c1b06fa0c01545c2dd2eb57eeac1b64de240ba7d33e827cb48715e",
+      "family": "Hybrid",
+      "param_count": 516996,
+      "total_ckpt_bytes": 6326925,
+      "registry_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\H02_DualHead_ResUNet_registry_v001.json",
+      "registry_sha256": "965590a188fd67501fe906141fbfa74262923ce4cb6d3c20f3179f3e7a7a13a1",
+      "checkpoints": [
+        {
+          "seed": 42,
+          "best_epoch": 20,
+          "best_val_dice": 0.66586,
+          "param_count": 516996,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\H02_DualHead_ResUNet_seed42_best.pt",
+          "file_size_bytes": 2108905,
+          "sha256": "6f29337722dd054f94a0965d2e2a39c60feedb9cf585933c33e8fe63a8e0590b"
+        },
+        {
+          "seed": 101,
+          "best_epoch": 20,
+          "best_val_dice": 0.69795,
+          "param_count": 516996,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\H02_DualHead_ResUNet_seed101_best.pt",
+          "file_size_bytes": 2109010,
+          "sha256": "df32f09a90ba088c92de0e7b5bccb462881004e033b952c71066f0a345d48fc5"
+        },
+        {
+          "seed": 202,
+          "best_epoch": 18,
+          "best_val_dice": 0.68596,
+          "param_count": 516996,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\H02_DualHead_ResUNet_seed202_best.pt",
+          "file_size_bytes": 2109010,
+          "sha256": "4cc95e652a16f20168315027969cd14bc537591aaf610c220555f8dd2b56469f"
+        }
+      ],
+      "uncertainty_available": true,
+      "uncertainty_method": "3-seed ensemble mean class std + predicted distance agreement"
+    },
+    "H03_Deep_RAG_Refinement": {
+      "model_id": "H03_Deep_RAG_Refinement",
+      "train_val_csv": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\tables\\c4_H03_Deep_RAG_Refinement_train_val_v001.csv",
+      "train_val_csv_sha256": "f5c8456a38a7581a4b52bdd616f0b8d9b982cb99496831de56abc0affc867516",
+      "family": "Hybrid",
+      "param_count": 514643,
+      "total_ckpt_bytes": 6286319,
+      "registry_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\H03_Deep_RAG_Refinement_registry_v001.json",
+      "registry_sha256": "75b1751a4ba6b04e90532ad5e6ed1959e8af20f7871314086d8bc8e0f233d2cb",
+      "checkpoints": [],
+      "uncertainty_available": true,
+      "uncertainty_method": "Inherited M04_ResUNet 3-seed ensemble uncertainty + per-cell interior probability"
+    },
+    "H04_AttnUNet_BoundaryTopo_TTA": {
+      "model_id": "H04_AttnUNet_BoundaryTopo_TTA",
+      "train_val_csv": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\tables\\c4_H04_AttnUNet_BoundaryTopo_TTA_train_val_v001.csv",
+      "train_val_csv_sha256": "a1d365f16d73510f347eccfc5190e099e7036534ab809dee4b0b9cf0a3663403",
+      "family": "Hybrid",
+      "param_count": 496094,
+      "total_ckpt_bytes": 6112950,
+      "registry_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\H04_AttnUNet_BoundaryTopo_TTA_registry_v001.json",
+      "registry_sha256": "fbb155b69b26cc52c8b7ce9ad9f544928d1e768a7be5be8453b7fc13bdde4486",
+      "checkpoints": [
+        {
+          "seed": 42,
+          "best_epoch": 20,
+          "best_val_dice": 0.66346,
+          "param_count": 496094,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\H04_AttnUNet_BoundaryTopo_TTA_seed42_best.pt",
+          "file_size_bytes": 2037562,
+          "sha256": "893faddc0a1f0aeb952dd2a7439f94face4d5aab34c4cd2d03c87fc8afa7117a"
+        },
+        {
+          "seed": 101,
+          "best_epoch": 20,
+          "best_val_dice": 0.66577,
+          "param_count": 496094,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\H04_AttnUNet_BoundaryTopo_TTA_seed101_best.pt",
+          "file_size_bytes": 2037694,
+          "sha256": "82f264be26f3b75debe216e85442f15c2a6762066cbbb22a56608252c4d396c9"
+        },
+        {
+          "seed": 202,
+          "best_epoch": 13,
+          "best_val_dice": 0.67974,
+          "param_count": 496094,
+          "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\H04_AttnUNet_BoundaryTopo_TTA_seed202_best.pt",
+          "file_size_bytes": 2037694,
+          "sha256": "de876203d75e7a5478a35076c2c046dcc4e43582914cc18a1a3f7f2f16680d6d"
+        }
+      ],
+      "uncertainty_available": true,
+      "uncertainty_method": "3-seed x 4-way TTA (12 forward passes) probability std"
+    }
+  }
+}

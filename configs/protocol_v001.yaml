@@ -1,0 +1,144 @@
+# Frozen Experimental Protocol v001
+# Research use only. Make no clinical claims.
+
+project:
+  name: "Corneal Endothelium Model Comparison"
+  version: "v001"
+  seed: 42
+  disclaimer: "Research use only"
+
+paths:
+  dataset_dir: "D:\\Sankara Eye Hospital\\Corneal\\SREP-18-33533B-master\\SREP-18-33533B-master\\images_and_labels\\images_and_labels"
+  work_dir: "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison"
+  splits:
+    train_csv: "outputs\\tables\\split_train_v001.csv"
+    val_csv: "outputs\\tables\\split_val_v001.csv"
+    test_csv: "outputs\\tables\\split_test_v001.csv"
+    all_reference_csv: "outputs\\tables\\dataset_reference_all_v001.csv"
+    split_manifest_json: "outputs\\tables\\split_manifest_v001.json"
+
+data:
+  image_glob: "*.tiff"
+  label_extension: ".txt"
+  width: 260
+  height: 477
+  pixel_scale_um: null  # UNKNOWN in SREP-18-33533B
+  include_tags: ["0", "1"]
+  drop_oob_points: true
+  split_ratios:
+    train: 0.70
+    val: 0.15
+    test: 0.15
+  group_column: "group_id"
+  stratify_column: "quality_tier"
+
+quality_proxy:
+  laplacian_weight: 0.5
+  contrast_weight: 0.5
+  laplacian_norm_cap: 150.0
+  contrast_norm_cap: 50.0
+  zero_cell_tier_name: "zero_cell"
+  tier_labels: ["low", "medium", "high"]
+
+reference_voronoi:
+  min_interior_cells: 10
+  min_hull_cells: 3
+  max_vertex_dist_factor: 1.25
+  edge_length_eps: 1.0e-9
+
+morphometry:
+  pixel_scale_um: null
+  min_cell_area_px: 15
+  border_width_px: 1
+  rag_dilation_px: 2
+  max_border_gap_px: 2.5
+  min_valid_cells: 10
+  ddof: 1
+  boundary_tolerance_px: 2.0
+  matched_iou_threshold: 0.5
+  centroid_match_factor: 0.5
+
+preprocessing:
+  # Stateless per-image preprocessing shared across classical & trainable models
+  flatfield_correction:
+    enabled: true
+    method: "divide_gaussian"
+    sigma: 35.0
+  contrast_normalization:
+    enabled: true
+    method: "clahe"
+    clahe_clip_limit: 2.0
+    clahe_tile_grid: [8, 8]
+  denoising:
+    enabled: true
+    method: "bilateral"
+    bilateral_d: 5
+    bilateral_sigma_color: 25.0
+    bilateral_sigma_space: 5.0
+  corpus_scaler:
+    enabled: false
+
+deep_training_protocol:
+  seeds: [42, 101, 202]
+  pad_height: 480
+  pad_width: 272
+  crop_size: 160
+  supervised_crop_prob: 0.85
+  ignore_index: -100
+  border_thickness_px: 2
+  num_classes: 3
+  batch_size: 8
+  num_workers: 0
+  max_epochs: 20
+  early_stopping_patience: 6
+  learning_rate: 0.0015
+  weight_decay: 0.0001
+  loss_weights:
+    ce: 1.0
+    dice: 1.0
+    boundary: 0.75
+  class_weights: [0.5, 1.0, 2.5]
+  augmentations:
+    hflip_prob: 0.5
+    vflip_prob: 0.5
+    rot90_prob: 0.5
+    small_rotate_deg: 15.0
+    brightness_jitter: 0.18
+    contrast_jitter: 0.18
+    blur_prob: 0.25
+    noise_prob: 0.30
+    noise_std: 0.04
+    jpeg_prob: 0.30
+    jpeg_quality_range: [55, 95]
+  postprocessing:
+    bg_prob_threshold: 0.50
+    interior_prob_threshold: 0.35
+    min_peak_distance_px: 9
+    peak_threshold_rel: 0.20
+    compactness: 0.01
+    min_tissue_pixels: 400
+
+tolerances:
+  standard:
+    ecd_rel_pct: 10.0
+    cv_rel_pct: 10.0
+    hex_abs_pp: 5.0
+  strict:
+    ecd_rel_pct: 5.0
+    cv_rel_pct: 5.0
+    hex_abs_pp: 2.5
+  bootstrap_resamples: 2000
+  bootstrap_seed: 42
+
+best_model_rule:
+  primary: "n_all3_standard_within"
+  tie_breaker_1: "mean_normalised_error_standard"
+  tie_breaker_2: "mean_runtime_sec_per_image"
+
+explainability_sample_rule:
+  split: "test"
+  require_valid_reference: true
+  categories:
+    - "highest_valid_cell_count"
+    - "median_valid_cell_count"
+    - "lowest_proxy_quality_score"

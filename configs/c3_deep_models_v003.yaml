@@ -1,0 +1,38 @@
+# C3 Deep Learning Models Configuration v003 (C3a + C3b + C3c)
+# Research use only. Fair common protocol across all trainable deep models.
+
+protocol_config: "configs\\protocol_v001.yaml"
+
+models:
+  M03_UNet:
+    arch: "unet"
+    base_channels: 16
+    dropout_p: 0.10
+    num_classes: 3
+  M04_ResUNet:
+    arch: "res_unet"
+    base_channels: 16
+    dropout_p: 0.10
+    num_classes: 3
+  M05_AttentionUNet:
+    arch: "attention_unet"
+    base_channels: 16
+    dropout_p: 0.10
+    num_classes: 3
+  M06_UNetPlusPlus:
+    arch: "unet_plusplus"
+    base_channels: 14
+    dropout_p: 0.10
+    num_classes: 3
+  M07_FPN:
+    arch: "smp_fpn"
+    encoder_name: "mobilenet_v2"
+    decoder_pyramid_channels: 128
+    decoder_segmentation_channels: 64
+    dropout_p: 0.10
+    num_classes: 3
+  M08_LightUNet:
+    arch: "unet"
+    base_channels: 12
+    dropout_p: 0.10
+    num_classes: 3

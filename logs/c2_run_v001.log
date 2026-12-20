@@ -1,0 +1,15 @@
+[2026-12-17T04:28:16.102305+00:00] [c2_20261217T042816Z_ad8b9ed1] === C2 STAGE TUNE (VAL ONLY) ===
+[2026-12-17T04:33:58.847826+00:00] [c2_20261217T043358Z_1961a78c] === C2 STAGE TUNE v002 (VAL ONLY, FAST SCORING) ===
+[2026-12-17T04:39:19.062903+00:00] [c2_20261217T043919Z_796441dc] === C2 STAGE TUNE M01 (VAL ONLY) ===
+[2026-12-17T04:42:25.329430+00:00] [c2_20261217T043919Z_796441dc] Saved D:\Sankara Eye Hospital\Corneal_Model_Comparison\outputs\tables\c2_m01_val_trials_v001.csv
+[2026-12-17T04:42:43.012642+00:00] [c2_20261217T044242Z_2bd74080] === C2 STAGE TUNE M02 (VAL ONLY) ===
+[2026-12-17T04:43:37.697495+00:00] [c2_20261217T044337Z_3b88da75] === C2 STAGE TUNE M02 v004 (VAL ONLY) ===
+[2026-12-17T04:46:24.312533+00:00] [c2_20261217T044337Z_3b88da75] Saved D:\Sankara Eye Hospital\Corneal_Model_Comparison\outputs\tables\c2_m02_val_trials_v001.csv and frozen D:\Sankara Eye Hospital\Corneal_Model_Comparison\configs\classical_frozen_v001.yaml
+[2026-12-17T04:48:53.279875+00:00] [c2_20261217T044853Z_a210332d] === C2 STAGE EXPORT v005 (TRAIN + VAL ONLY; model=M01) ===
+[2026-12-17T04:53:58.868154+00:00] [c2_20261217T045358Z_30bbea33] === C2 EXPORT CHUNK (M01_Ridge_Watershed, chunk_size=110) ===
+[2026-12-17T04:56:43.395071+00:00] [c2_20261217T045643Z_0a2c8c23] === C2 EXPORT CHUNK (M01_Ridge_Watershed, chunk_size=110) ===
+[2026-12-17T04:57:37.948476+00:00] [c2_20261217T045737Z_2a6c5334] === C2 EXPORT CHUNK (M01_Ridge_Watershed, chunk_size=110) ===
+[2026-12-17T04:58:27.923241+00:00] [c2_20261217T045737Z_2a6c5334] Completed M01_Ridge_Watershed train+val (328 rows): val={"n_total": 57, "n_orig_valid": 40, "n_both_valid": 40, "n_all3_std": 2, "pct_all3_std_of_orig_valid": 5.0, "n_all3_strict": 1, "n_ecd_std": 9, "n_cv_std": 5, "n_hex_std": 17, "n_num_std": 4, "mean_norm_err_std": 4.3092, "mean_dice": 0.765, "mean_boundary_f1": 0.6331, "mean_matched_f1": 0.5696, "mean_runtime_sec": 0.4213}
+[2026-12-17T04:58:40.245503+00:00] [c2_20261217T045840Z_d206ed4f] === C2 EXPORT CHUNK (M02_Adaptive_Watershed, chunk_size=170) ===
+[2026-12-17T05:00:46.397704+00:00] [c2_20261217T050046Z_f177a974] === C2 EXPORT CHUNK (M02_Adaptive_Watershed, chunk_size=170) ===
+[2026-12-17T05:02:12.206756+00:00] [c2_20261217T050046Z_f177a974] Completed M02_Adaptive_Watershed train+val (328 rows): val={"n_total": 57, "n_orig_valid": 40, "n_both_valid": 40, "n_all3_std": 3, "pct_all3_std_of_orig_valid": 7.5, "n_all3_strict": 0, "n_ecd_std": 12, "n_cv_std": 7, "n_hex_std": 11, "n_num_std": 5, "mean_norm_err_std": 4.7588, "mean_dice": 0.775, "mean_boundary_f1": 0.6192, "mean_matched_f1": 0.4746, "mean_runtime_sec": 0.3422}

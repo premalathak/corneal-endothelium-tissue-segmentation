@@ -1,0 +1,12 @@
+[2026-12-16T14:48:39.733629+00:00] [c0_20261216T144839Z_277118b7] === START C0 MANIFEST AND AUDIT ===
+[2026-12-16T14:48:39.735630+00:00] [c0_20261216T144839Z_277118b7] Building before-manifest for D:\Sankara Eye Hospital\Corneal
+[2026-12-17T03:53:26.243536+00:00] [c0_20261217T035326Z_096a2bdd] === START C0 MANIFEST AND AUDIT ===
+[2026-12-17T03:53:26.244540+00:00] [c0_20261217T035326Z_096a2bdd] Building before-manifest for D:\Sankara Eye Hospital\Corneal
+[2026-12-17T03:55:46.557238+00:00] [c0_20261217T035326Z_096a2bdd] Manifest complete: {"manifest_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\reports\\manifest_before_v001.csv", "total_files": 9233, "total_non_image_files_hashed": 5460, "total_bytes": 1849822054, "poc_files": 8174, "poc_non_image_files_hashed": 4970}
+[2026-12-17T03:55:46.560756+00:00] [c0_20261217T035326Z_096a2bdd] Inspecting hardware and Python libraries
+[2026-12-17T03:55:55.886018+00:00] [c0_20261217T035326Z_096a2bdd] Hardware and library inspection complete
+[2026-12-17T03:55:55.886018+00:00] [c0_20261217T035326Z_096a2bdd] Auditing dataset at D:\Sankara Eye Hospital\Corneal\SREP-18-33533B-master\SREP-18-33533B-master\images_and_labels\images_and_labels
+[2026-12-17T03:56:07.403693+00:00] [c0_20261217T035326Z_096a2bdd] Dataset audit complete: total_files=770, corrupt=385, dup_hashes=1
+[2026-12-17T03:56:07.405733+00:00] [c0_20261217T035326Z_096a2bdd] Saved D:\Sankara Eye Hospital\Corneal_Model_Comparison\reports\c0_audit_v001.json
+[2026-12-17T03:56:53.448747+00:00] [c0_deep_20261217T035653Z_baa23d7e] Starting C0 deep dataset audit v003 (.tiff vs .txt)
+[2026-12-17T03:56:54.994441+00:00] [c0_deep_20261217T035653Z_baa23d7e] C0 deep dataset audit complete -> D:\Sankara Eye Hospital\Corneal_Model_Comparison\reports\c0_dataset_deep_audit_v003.json

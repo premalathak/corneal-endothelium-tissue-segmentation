@@ -1,0 +1,18 @@
+[2026-12-19T04:58:37.146028+00:00] [c7_20261219T045836Z_d0227fd7] === C7 RERUN (M01_Ridge_Watershed, remaining=57, chunk_size=60) ===
+[2026-12-19T04:59:43.432467+00:00] [c7_20261219T045943Z_4cbd1bde] === C7 RERUN (M02_Adaptive_Watershed, remaining=57, chunk_size=60) ===
+[2026-12-19T05:00:51.751533+00:00] [c7_20261219T050051Z_72c9d57b] === C7 RERUN (M03_UNet, remaining=57, chunk_size=60) ===
+[2026-12-19T05:02:36.440861+00:00] [c7_20261219T050236Z_79628338] === C7 RERUN (M04_ResUNet, remaining=57, chunk_size=60) ===
+[2026-12-19T05:05:07.766588+00:00] [c7_20261219T050507Z_03d069d7] === C7 RERUN (M05_AttentionUNet, remaining=57, chunk_size=60) ===
+[2026-12-19T05:06:43.059196+00:00] [c7_20261219T050642Z_ead9536f] === C7 RERUN (M06_UNetPlusPlus, remaining=57, chunk_size=60) ===
+[2026-12-19T05:08:35.595886+00:00] [c7_20261219T050834Z_790c2e26] === C7 RERUN (M07_FPN, remaining=57, chunk_size=60) ===
+[2026-12-19T05:23:56.067347+00:00] [c7_20261219T052355Z_088aa28a] === C7 RERUN (M08_LightUNet, remaining=57, chunk_size=60) ===
+[2026-12-19T05:25:27.498604+00:00] [c7_20261219T052527Z_49909b56] === C7 RERUN (H01_Ensemble_Fusion, remaining=57, chunk_size=30) ===
+[2026-12-19T05:27:18.891853+00:00] [c7_20261219T052718Z_95b2e56f] === C7 RERUN (H01_Ensemble_Fusion, remaining=27, chunk_size=30) ===
+[2026-12-19T05:29:19.267647+00:00] [c7_20261219T052918Z_e3f6f882] === C7 RERUN (H02_DualHead_ResUNet, remaining=57, chunk_size=60) ===
+[2026-12-19T05:31:18.969873+00:00] [c7_20261219T053118Z_e4bb2638] === C7 RERUN (H03_Deep_RAG_Refinement, remaining=57, chunk_size=30) ===
+[2026-12-19T05:33:01.137162+00:00] [c7_20261219T053300Z_82a4b2a3] === C7 RERUN (H03_Deep_RAG_Refinement, remaining=27, chunk_size=30) ===
+[2026-12-19T05:34:28.374939+00:00] [c7_20261219T053428Z_9a977b15] === C7 RERUN (H04_AttnUNet_BoundaryTopo_TTA, remaining=57, chunk_size=29) ===
+[2026-12-19T05:36:38.558189+00:00] [c7_20261219T053638Z_5ba65c89] === C7 RERUN (H04_AttnUNet_BoundaryTopo_TTA, remaining=28, chunk_size=29) ===
+[2026-12-19T05:39:20.236491+00:00] [c7_20261219T053919Z_864c6aaa] Rerun comparison PASSED: {"run_id": "c7_20261219T053919Z_864c6aaa", "models_verified": 12, "test_rows_per_model": 57, "max_numeric_diff_vs_c5_excluding_runtime": 0.0, "label_maps_bitwise_identical": true, "ranks_and_counts_identical": true, "top_model": "M04_ResUNet", "rerun_mcnemar_p": 1.0, "confusion_csv": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\tables\\c7_tolerance_confusion_v001.csv"}
+[2026-12-19T05:45:27.535342+00:00] [c7_20261219T054012Z_5b1d1a41] Manifests built: diff={"run_id": "c7_20261219T054012Z_5b1d1a41", "before_total_files": 9233, "after_total_files": 9233, "before_poc_files": 8174, "after_poc_files": 8174, "added_count": 0, "deleted_count": 0, "changed_count": 0, "identical_zero_diff": true}, new_files=11803, venv_files=1497
+[2026-12-19T05:48:47.698209+00:00] [c7_20261219T054646Z_869cf605] Manifests built: diff={"run_id": "c7_20261219T054646Z_869cf605", "before_total_files": 9233, "after_total_files": 9233, "before_poc_files": 8174, "after_poc_files": 8174, "added_count": 0, "deleted_count": 0, "changed_count": 0, "identical_zero_diff": true}, new_files=11806, venv_files=1497

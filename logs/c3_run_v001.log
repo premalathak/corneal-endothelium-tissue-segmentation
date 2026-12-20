@@ -1,0 +1,185 @@
+[2026-12-17T05:08:34.635685+00:00] [c3_20261217T050817Z_b089117d] Train chunk start: M03_UNet seed=42 start_epoch=1 params=487747
+[2026-12-17T05:14:21.563894+00:00] [c3_20261217T051340Z_dc37837f] Train chunk start: M03_UNet seed=42 start_epoch=5 params=487747
+[2026-12-17T05:17:55.398196+00:00] [c3_20261217T051734Z_5c4b0025] Train chunk start: M03_UNet seed=42 start_epoch=8 params=487747
+[2026-12-17T05:22:10.620403+00:00] [c3_20261217T052150Z_2d514383] Train chunk start: M03_UNet seed=42 start_epoch=11 params=487747
+[2026-12-17T05:26:38.795398+00:00] [c3_20261217T052611Z_e3e099f1] Train chunk start: M03_UNet seed=42 start_epoch=13 params=487747
+[2026-12-17T05:31:07.672798+00:00] [c3_20261217T053028Z_d447b35f] Train chunk start: M03_UNet seed=42 start_epoch=15 params=487747
+[2026-12-17T05:35:35.940848+00:00] [c3_20261217T053502Z_dc4a97f3] Train chunk start: M03_UNet seed=42 start_epoch=17 params=487747
+[2026-12-17T05:39:39.325190+00:00] [c3_20261217T053929Z_15c9e9b4] Train chunk start: M03_UNet seed=42 start_epoch=19 params=487747
+[2026-12-17T05:40:40.652401+00:00] [c3_20261217T053929Z_15c9e9b4] Finished M03_UNet seed=42 at ep=20, best_ep=20, best_val_dice=0.6654, total_sec=1449.4
+[2026-12-17T05:41:08.428633+00:00] [c3_20261217T054057Z_1c067719] Train chunk start: M03_UNet seed=101 start_epoch=1 params=487747
+[2026-12-17T05:44:54.771883+00:00] [c3_20261217T054437Z_b730f074] Train chunk start: M03_UNet seed=101 start_epoch=5 params=487747
+[2026-12-17T05:49:20.332922+00:00] [c3_20261217T054901Z_a9776894] Train chunk start: M03_UNet seed=101 start_epoch=7 params=487747
+[2026-12-17T05:53:30.437280+00:00] [c3_20261217T055312Z_6849780e] Train chunk start: M03_UNet seed=101 start_epoch=9 params=487747
+[2026-12-17T06:01:00.881113+00:00] [c3_20261217T060033Z_69a374ca] Train chunk start: M03_UNet seed=101 start_epoch=10 params=487747
+[2026-12-17T06:05:31.573667+00:00] [c3_20261217T060524Z_37e186c5] Train chunk start: M03_UNet seed=101 start_epoch=12 params=487747
+[2026-12-17T06:10:28.075938+00:00] [c3_20261217T061020Z_69d8eee0] Train chunk start: M03_UNet seed=101 start_epoch=14 params=487747
+[2026-12-17T06:14:24.806390+00:00] [c3_20261217T061417Z_46d356af] Train chunk start: M03_UNet seed=101 start_epoch=16 params=487747
+[2026-12-17T06:17:54.925113+00:00] [c3_20261217T061748Z_07e98356] Train chunk start: M03_UNet seed=101 start_epoch=18 params=487747
+[2026-12-17T06:22:15.230168+00:00] [c3_20261217T062201Z_75bfb90f] Train chunk start: M03_UNet seed=101 start_epoch=20 params=487747
+[2026-12-17T06:23:56.395587+00:00] [c3_20261217T062201Z_75bfb90f] Finished M03_UNet seed=101 at ep=20, best_ep=20, best_val_dice=0.6784, total_sec=1755.1
+[2026-12-17T06:24:31.640075+00:00] [c3_20261217T062420Z_1de9009a] Train chunk start: M03_UNet seed=202 start_epoch=1 params=487747
+[2026-12-17T06:26:41.569009+00:00] [c3_20261217T062637Z_d6361d1a] Train chunk start: M03_UNet seed=202 start_epoch=2 params=487747
+[2026-12-17T06:29:26.103517+00:00] [c3_20261217T062920Z_6ef5557d] Train chunk start: M03_UNet seed=202 start_epoch=4 params=487747
+[2026-12-17T06:32:40.948504+00:00] [c3_20261217T063235Z_fb834870] Train chunk start: M03_UNet seed=202 start_epoch=6 params=487747
+[2026-12-17T06:36:49.882591+00:00] [c3_20261217T063645Z_b5ad700a] Train chunk start: M03_UNet seed=202 start_epoch=9 params=487747
+[2026-12-17T06:40:04.705758+00:00] [c3_20261217T064000Z_9de027c9] Train chunk start: M03_UNet seed=202 start_epoch=12 params=487747
+[2026-12-17T06:44:20.390058+00:00] [c3_20261217T064415Z_79d8a89f] Train chunk start: M03_UNet seed=202 start_epoch=15 params=487747
+[2026-12-17T06:47:53.006347+00:00] [c3_20261217T064743Z_9017dc6e] Train chunk start: M03_UNet seed=202 start_epoch=18 params=487747
+[2026-12-17T06:51:30.649269+00:00] [c3_20261217T064743Z_9017dc6e] Finished M03_UNet seed=202 at ep=20, best_ep=18, best_val_dice=0.6666, total_sec=1345.2
+[2026-12-17T06:52:04.818039+00:00] [c3_20261217T065204Z_7664e114] === C3 EXPORT TRAIN+VAL (M03_UNet) ===
+[2026-12-17T06:57:14.015096+00:00] [c3_20261217T065713Z_bba87bdf] === C3 EXPORT CHUNK (M03_UNet, chunk_size=110) ===
+[2026-12-17T06:59:55.774884+00:00] [c3_20261217T065955Z_966bd51a] === C3 EXPORT CHUNK (M03_UNet, chunk_size=110) ===
+[2026-12-17T07:02:41.413557+00:00] [c3_20261217T070241Z_9cd0008c] === C3 EXPORT CHUNK (M03_UNet, chunk_size=110) ===
+[2026-12-17T07:05:23.911967+00:00] [c3_20261217T070241Z_9cd0008c] Exported M03_UNet (328 rows): val={"n_total": 57, "n_orig_valid": 40, "n_both_valid": 38, "n_all3_std": 0, "pct_all3_std_of_orig_valid": 0.0, "n_all3_strict": 0, "n_ecd_std": 16, "n_cv_std": 2, "n_hex_std": 14, "n_num_std": 7, "mean_norm_err_std": 3.3527, "mean_dice": 0.7623, "mean_boundary_f1": 0.6909, "mean_matched_f1": 0.6758, "mean_runtime_sec": 1.2688}
+[2026-12-17T07:06:05.205578+00:00] [c3_20261217T070558Z_58e8287e] Train chunk start: M04_ResUNet seed=42 start_epoch=1 params=514643
+[2026-12-17T07:09:29.498937+00:00] [c3_20261217T070923Z_679ce872] Train chunk start: M04_ResUNet seed=42 start_epoch=3 params=514643
+[2026-12-17T07:12:36.697221+00:00] [c3_20261217T071232Z_acd4a01e] Train chunk start: M04_ResUNet seed=42 start_epoch=5 params=514643
+[2026-12-17T07:14:50.066462+00:00] [c3_20261217T071446Z_ea35f311] Train chunk start: M04_ResUNet seed=42 start_epoch=7 params=514643
+[2026-12-17T07:17:48.087370+00:00] [c3_20261217T071744Z_1b831012] Train chunk start: M04_ResUNet seed=42 start_epoch=10 params=514643
+[2026-12-17T07:20:58.913843+00:00] [c3_20261217T072052Z_e7ed654e] Train chunk start: M04_ResUNet seed=42 start_epoch=12 params=514643
+[2026-12-17T07:23:36.160208+00:00] [c3_20261217T072334Z_e84dbbbc] Train chunk start: M04_ResUNet seed=42 start_epoch=15 params=514643
+[2026-12-17T07:25:55.679926+00:00] [c3_20261217T072553Z_07eb8882] Train chunk start: M04_ResUNet seed=42 start_epoch=18 params=514643
+[2026-12-17T07:55:54.221607+00:00] [c3_20261217T075550Z_dc5d8b68] Train chunk start: M04_ResUNet seed=42 start_epoch=19 params=514643
+[2026-12-17T07:57:49.797679+00:00] [c3_20261217T075550Z_dc5d8b68] Finished M04_ResUNet seed=42 at ep=20, best_ep=14, best_val_dice=0.6687, total_sec=1149.7
+[2026-12-17T07:58:21.339776+00:00] [c3_20261217T075816Z_8d8429b5] Train chunk start: M04_ResUNet seed=101 start_epoch=1 params=514643
+[2026-12-17T08:02:33.549885+00:00] [c3_20261217T080229Z_ad1c8aa5] Train chunk start: M04_ResUNet seed=101 start_epoch=4 params=514643
+[2026-12-17T08:05:20.796889+00:00] [c3_20261217T080516Z_29dee770] Train chunk start: M04_ResUNet seed=101 start_epoch=6 params=514643
+[2026-12-17T08:09:13.866782+00:00] [c3_20261217T080909Z_7afffbbe] Train chunk start: M04_ResUNet seed=101 start_epoch=9 params=514643
+[2026-12-17T08:12:05.293343+00:00] [c3_20261217T081201Z_eb518fd8] Train chunk start: M04_ResUNet seed=101 start_epoch=11 params=514643
+[2026-12-17T08:16:10.453249+00:00] [c3_20261217T081604Z_71eadb46] Train chunk start: M04_ResUNet seed=101 start_epoch=14 params=514643
+[2026-12-17T08:19:22.860467+00:00] [c3_20261217T081918Z_7a5062a0] Train chunk start: M04_ResUNet seed=101 start_epoch=16 params=514643
+[2026-12-17T08:22:14.529678+00:00] [c3_20261217T082209Z_0b09c05d] Train chunk start: M04_ResUNet seed=101 start_epoch=18 params=514643
+[2026-12-17T08:25:08.293190+00:00] [c3_20261217T082209Z_0b09c05d] Finished M04_ResUNet seed=101 at ep=20, best_ep=20, best_val_dice=0.6967, total_sec=1390.6
+[2026-12-17T08:25:36.853522+00:00] [c3_20261217T082533Z_bc00713e] Train chunk start: M04_ResUNet seed=202 start_epoch=1 params=514643
+[2026-12-17T08:29:08.547214+00:00] [c3_20261217T082903Z_2126377a] Train chunk start: M04_ResUNet seed=202 start_epoch=4 params=514643
+[2026-12-17T08:33:02.842456+00:00] [c3_20261217T083257Z_5b97bc58] Train chunk start: M04_ResUNet seed=202 start_epoch=7 params=514643
+[2026-12-17T08:36:00.684748+00:00] [c3_20261217T083554Z_adcbb869] Train chunk start: M04_ResUNet seed=202 start_epoch=9 params=514643
+[2026-12-17T08:40:04.164158+00:00] [c3_20261217T083954Z_8ab8eb88] Train chunk start: M04_ResUNet seed=202 start_epoch=12 params=514643
+[2026-12-17T08:43:18.717707+00:00] [c3_20261217T084314Z_f3fb12bf] Train chunk start: M04_ResUNet seed=202 start_epoch=14 params=514643
+[2026-12-17T08:47:15.176691+00:00] [c3_20261217T084709Z_205c3a94] Train chunk start: M04_ResUNet seed=202 start_epoch=17 params=514643
+[2026-12-17T08:50:16.118288+00:00] [c3_20261217T085010Z_2442fc9e] Train chunk start: M04_ResUNet seed=202 start_epoch=19 params=514643
+[2026-12-17T08:52:35.168073+00:00] [c3_20261217T085010Z_2442fc9e] Finished M04_ResUNet seed=202 at ep=20, best_ep=18, best_val_dice=0.6775, total_sec=1371.3
+[2026-12-17T08:52:50.033461+00:00] [c3_20261217T085249Z_1c24b210] === C3 EXPORT CHUNK (M04_ResUNet, chunk_size=110) ===
+[2026-12-17T08:56:07.915152+00:00] [c3_20261217T085607Z_7824f627] === C3 EXPORT CHUNK (M04_ResUNet, chunk_size=110) ===
+[2026-12-17T08:59:21.889442+00:00] [c3_20261217T085921Z_5a4e4e3d] === C3 EXPORT CHUNK (M04_ResUNet, chunk_size=110) ===
+[2026-12-17T09:01:51.284758+00:00] [c3_20261217T085921Z_5a4e4e3d] Exported M04_ResUNet (328 rows): val={"n_total": 57, "n_orig_valid": 40, "n_both_valid": 38, "n_all3_std": 0, "pct_all3_std_of_orig_valid": 0.0, "n_all3_strict": 0, "n_ecd_std": 23, "n_cv_std": 3, "n_hex_std": 16, "n_num_std": 10, "mean_norm_err_std": 2.7168, "mean_dice": 0.7631, "mean_boundary_f1": 0.702, "mean_matched_f1": 0.709, "mean_runtime_sec": 0.9139}
+[2026-12-17T10:00:11.785554+00:00] [c3_20261217T100005Z_8edd953d] Train chunk start: M05_AttentionUNet seed=42 start_epoch=1 params=496094
+[2026-12-17T10:04:16.408094+00:00] [c3_20261217T100412Z_c238c954] Train chunk start: M05_AttentionUNet seed=42 start_epoch=4 params=496094
+[2026-12-17T10:07:07.957505+00:00] [c3_20261217T100703Z_aea05eef] Train chunk start: M05_AttentionUNet seed=42 start_epoch=6 params=496094
+[2026-12-17T10:11:09.520896+00:00] [c3_20261217T101106Z_ec3b1bf4] Train chunk start: M05_AttentionUNet seed=42 start_epoch=9 params=496094
+[2026-12-17T10:14:05.551238+00:00] [c3_20261217T101401Z_a9b7f9aa] Train chunk start: M05_AttentionUNet seed=42 start_epoch=11 params=496094
+[2026-12-17T10:18:02.853876+00:00] [c3_20261217T101758Z_5ea664e8] Train chunk start: M05_AttentionUNet seed=42 start_epoch=14 params=496094
+[2026-12-17T10:21:04.608920+00:00] [c3_20261217T102100Z_e01aafc9] Train chunk start: M05_AttentionUNet seed=42 start_epoch=17 params=496094
+[2026-12-17T10:24:55.283065+00:00] [c3_20261217T102450Z_4ba54d4e] Train chunk start: M05_AttentionUNet seed=42 start_epoch=20 params=496094
+[2026-12-17T10:26:11.860819+00:00] [c3_20261217T102450Z_4ba54d4e] Finished M05_AttentionUNet seed=42 at ep=20, best_ep=20, best_val_dice=0.6427, total_sec=1328.4
+[2026-12-17T10:26:33.003016+00:00] [c3_20261217T102628Z_7a839af6] Train chunk start: M05_AttentionUNet seed=101 start_epoch=1 params=496094
+[2026-12-17T10:29:14.736797+00:00] [c3_20261217T102910Z_048078cf] Train chunk start: M05_AttentionUNet seed=101 start_epoch=3 params=496094
+[2026-12-17T10:33:42.495415+00:00] [c3_20261217T103335Z_58a42fa9] Train chunk start: M05_AttentionUNet seed=101 start_epoch=6 params=496094
+[2026-12-17T10:37:07.285173+00:00] [c3_20261217T103703Z_657fcf1d] Train chunk start: M05_AttentionUNet seed=101 start_epoch=8 params=496094
+[2026-12-17T10:40:09.546043+00:00] [c3_20261217T104005Z_d54cdbbd] Train chunk start: M05_AttentionUNet seed=101 start_epoch=11 params=496094
+[2026-12-17T10:43:39.874734+00:00] [c3_20261217T104333Z_8413375c] Train chunk start: M05_AttentionUNet seed=101 start_epoch=13 params=496094
+[2026-12-17T10:47:58.823405+00:00] [c3_20261217T104751Z_280a7bee] Train chunk start: M05_AttentionUNet seed=101 start_epoch=15 params=496094
+[2026-12-17T10:51:21.793296+00:00] [c3_20261217T105112Z_2fe9c80e] Train chunk start: M05_AttentionUNet seed=101 start_epoch=16 params=496094
+[2026-12-17T10:56:15.708814+00:00] [c3_20261217T105608Z_3fafe98d] Train chunk start: M05_AttentionUNet seed=101 start_epoch=18 params=496094
+[2026-12-17T11:01:06.376949+00:00] [c3_20261217T110051Z_403f9159] Train chunk start: M05_AttentionUNet seed=101 start_epoch=20 params=496094
+[2026-12-17T11:03:05.379466+00:00] [c3_20261217T110051Z_403f9159] Finished M05_AttentionUNet seed=101 at ep=20, best_ep=20, best_val_dice=0.6608, total_sec=1749.1
+[2026-12-17T11:03:35.032000+00:00] [c3_20261217T110328Z_5afe4c38] Train chunk start: M05_AttentionUNet seed=202 start_epoch=1 params=496094
+[2026-12-17T11:06:09.913810+00:00] [c3_20261217T110603Z_b8968012] Train chunk start: M05_AttentionUNet seed=202 start_epoch=2 params=496094
+[2026-12-17T11:17:30.299752+00:00] [c3_20261217T111709Z_3b4c48b3] Train chunk start: M05_AttentionUNet seed=202 start_epoch=3 params=496094
+[2026-12-17T11:20:02.444560+00:00] [c3_20261217T111959Z_60976833] Train chunk start: M05_AttentionUNet seed=202 start_epoch=4 params=496094
+[2026-12-17T11:22:47.707630+00:00] [c3_20261217T112239Z_66da5882] Train chunk start: M05_AttentionUNet seed=202 start_epoch=5 params=496094
+[2026-12-17T11:25:19.603371+00:00] [c3_20261217T112517Z_a7b84302] Train chunk start: M05_AttentionUNet seed=202 start_epoch=5 params=496094
+[2026-12-17T11:34:33.766888+00:00] [c3_20261217T113430Z_2fa708d3] Train chunk start: M05_AttentionUNet seed=202 start_epoch=7 params=496094
+[2026-12-17T11:36:54.447909+00:00] [c3_20261217T113651Z_bdf15512] Train chunk start: M05_AttentionUNet seed=202 start_epoch=9 params=496094
+[2026-12-17T12:29:02.586725+00:00] [c3_20261217T122856Z_9b091e10] Train chunk start: M05_AttentionUNet seed=202 start_epoch=11 params=496094
+[2026-12-17T12:31:26.815218+00:00] [c3_20261217T123123Z_189835ea] Train chunk start: M05_AttentionUNet seed=202 start_epoch=13 params=496094
+[2026-12-17T12:34:48.029977+00:00] [c3_20261217T123443Z_0116302e] Train chunk start: M05_AttentionUNet seed=202 start_epoch=16 params=496094
+[2026-12-17T12:38:16.800069+00:00] [c3_20261217T123812Z_fa919786] Train chunk start: M05_AttentionUNet seed=202 start_epoch=19 params=496094
+[2026-12-17T12:40:25.098195+00:00] [c3_20261217T123812Z_fa919786] Finished M05_AttentionUNet seed=202 at ep=20, best_ep=18, best_val_dice=0.6612, total_sec=1792.7
+[2026-12-17T12:40:50.455160+00:00] [c3_20261217T124050Z_a17d2a7d] === C3 EXPORT CHUNK (M05_AttentionUNet, chunk_size=110) ===
+[2026-12-17T12:43:37.743004+00:00] [c3_20261217T124337Z_23ada881] === C3 EXPORT CHUNK (M05_AttentionUNet, chunk_size=110) ===
+[2026-12-17T12:46:21.811252+00:00] [c3_20261217T124621Z_2a30a0c3] === C3 EXPORT CHUNK (M05_AttentionUNet, chunk_size=110) ===
+[2026-12-17T12:48:40.937168+00:00] [c3_20261217T124621Z_2a30a0c3] Exported M05_AttentionUNet (328 rows): val={"n_total": 57, "n_orig_valid": 40, "n_both_valid": 38, "n_all3_std": 0, "pct_all3_std_of_orig_valid": 0.0, "n_all3_strict": 0, "n_ecd_std": 18, "n_cv_std": 0, "n_hex_std": 12, "n_num_std": 4, "mean_norm_err_std": 4.1359, "mean_dice": 0.7594, "mean_boundary_f1": 0.6788, "mean_matched_f1": 0.6398, "mean_runtime_sec": 0.9791}
+[2026-12-17T12:49:43.198362+00:00] [c3_20261217T124938Z_01c2ae57] Train chunk start: M06_UNetPlusPlus seed=42 start_epoch=1 params=428515
+[2026-12-17T12:53:02.814991+00:00] [c3_20261217T125258Z_d74c4815] Train chunk start: M06_UNetPlusPlus seed=42 start_epoch=3 params=428515
+[2026-12-17T13:04:13.487028+00:00] [c3_20261217T130408Z_71cd2aa1] Train chunk start: M06_UNetPlusPlus seed=42 start_epoch=5 params=428515
+[2026-12-17T13:07:25.934915+00:00] [c3_20261217T130722Z_a27929a6] Train chunk start: M06_UNetPlusPlus seed=42 start_epoch=7 params=428515
+[2026-12-17T13:10:45.507522+00:00] [c3_20261217T131041Z_c3d15686] Train chunk start: M06_UNetPlusPlus seed=42 start_epoch=9 params=428515
+[2026-12-17T13:14:29.071198+00:00] [c3_20261217T131425Z_6978ff9e] Train chunk start: M06_UNetPlusPlus seed=42 start_epoch=11 params=428515
+[2026-12-17T13:18:20.727099+00:00] [c3_20261217T131816Z_b30d2fe8] Train chunk start: M06_UNetPlusPlus seed=42 start_epoch=13 params=428515
+[2026-12-17T13:21:55.640406+00:00] [c3_20261217T132151Z_abb342e1] Train chunk start: M06_UNetPlusPlus seed=42 start_epoch=15 params=428515
+[2026-12-17T13:25:41.507565+00:00] [c3_20261217T132536Z_b1c95d19] Train chunk start: M06_UNetPlusPlus seed=42 start_epoch=17 params=428515
+[2026-12-17T13:30:07.490568+00:00] [c3_20261217T133002Z_b5d1b7c3] Train chunk start: M06_UNetPlusPlus seed=42 start_epoch=19 params=428515
+[2026-12-17T13:33:25.506727+00:00] [c3_20261217T133002Z_b5d1b7c3] Finished M06_UNetPlusPlus seed=42 at ep=20, best_ep=17, best_val_dice=0.6743, total_sec=1886.5
+[2026-12-17T13:33:53.582174+00:00] [c3_20261217T133349Z_637184be] Train chunk start: M06_UNetPlusPlus seed=101 start_epoch=1 params=428515
+[2026-12-17T13:37:27.372770+00:00] [c3_20261217T133724Z_16666387] Train chunk start: M06_UNetPlusPlus seed=101 start_epoch=3 params=428515
+[2026-12-17T13:39:41.788909+00:00] [c3_20261217T133939Z_3e1260a1] Train chunk start: M06_UNetPlusPlus seed=101 start_epoch=5 params=428515
+[2026-12-17T13:43:05.806467+00:00] [c3_20261217T134302Z_68ae7f33] Train chunk start: M06_UNetPlusPlus seed=101 start_epoch=8 params=428515
+[2026-12-17T13:45:55.405819+00:00] [c3_20261217T134552Z_000756e2] Train chunk start: M06_UNetPlusPlus seed=101 start_epoch=10 params=428515
+[2026-12-17T13:48:47.543811+00:00] [c3_20261217T134843Z_282f3678] Train chunk start: M06_UNetPlusPlus seed=101 start_epoch=12 params=428515
+[2026-12-17T13:52:26.202845+00:00] [c3_20261217T135221Z_9ea3a4af] Train chunk start: M06_UNetPlusPlus seed=101 start_epoch=14 params=428515
+[2026-12-17T13:56:30.905654+00:00] [c3_20261217T135626Z_36d41acf] Train chunk start: M06_UNetPlusPlus seed=101 start_epoch=16 params=428515
+[2026-12-17T14:00:16.640978+00:00] [c3_20261217T140012Z_38a819b7] Train chunk start: M06_UNetPlusPlus seed=101 start_epoch=18 params=428515
+[2026-12-17T14:03:25.121501+00:00] [c3_20261217T140320Z_d28b5362] Train chunk start: M06_UNetPlusPlus seed=101 start_epoch=20 params=428515
+[2026-12-17T14:04:41.584490+00:00] [c3_20261217T140320Z_d28b5362] Finished M06_UNetPlusPlus seed=101 at ep=20, best_ep=20, best_val_dice=0.6910, total_sec=1603.2
+[2026-12-17T14:05:01.425866+00:00] [c3_20261217T140456Z_e250cb20] Train chunk start: M06_UNetPlusPlus seed=202 start_epoch=1 params=428515
+[2026-12-17T14:07:19.830884+00:00] [c3_20261217T140714Z_f2a6662e] Train chunk start: M06_UNetPlusPlus seed=202 start_epoch=2 params=428515
+[2026-12-17T14:10:37.661567+00:00] [c3_20261217T141035Z_915171e5] Train chunk start: M06_UNetPlusPlus seed=202 start_epoch=4 params=428515
+[2026-12-17T14:13:47.310961+00:00] [c3_20261217T141345Z_7521fe8c] Train chunk start: M06_UNetPlusPlus seed=202 start_epoch=6 params=428515
+[2026-12-17T14:15:58.106365+00:00] [c3_20261217T141556Z_01b9c989] Train chunk start: M06_UNetPlusPlus seed=202 start_epoch=8 params=428515
+[2026-12-17T14:23:55.750042+00:00] [c3_20261217T142351Z_ff506b59] Train chunk start: M06_UNetPlusPlus seed=202 start_epoch=10 params=428515
+[2026-12-17T14:27:28.847379+00:00] [c3_20261217T142724Z_df17aae8] Train chunk start: M06_UNetPlusPlus seed=202 start_epoch=12 params=428515
+[2026-12-17T14:31:31.480459+00:00] [c3_20261217T143129Z_e87902e7] Train chunk start: M06_UNetPlusPlus seed=202 start_epoch=14 params=428515
+[2026-12-17T14:33:38.585563+00:00] [c3_20261217T143337Z_02dd25ab] Train chunk start: M06_UNetPlusPlus seed=202 start_epoch=16 params=428515
+[2026-12-17T16:04:09.322725+00:00] [c3_20261217T160407Z_ffee52ce] Train chunk start: M06_UNetPlusPlus seed=202 start_epoch=19 params=428515
+[2026-12-17T16:05:30.651226+00:00] [c3_20261217T160407Z_ffee52ce] Finished M06_UNetPlusPlus seed=202 at ep=19, best_ep=13, best_val_dice=0.6791, total_sec=1785.7
+[2026-12-17T16:05:59.146249+00:00] [c3_20261217T160558Z_08df0890] === C3 EXPORT CHUNK (M06_UNetPlusPlus, chunk_size=110) ===
+[2026-12-17T16:08:39.304353+00:00] [c3_20261217T160839Z_22201097] === C3 EXPORT CHUNK (M06_UNetPlusPlus, chunk_size=110) ===
+[2026-12-17T16:10:49.029131+00:00] [c3_20261217T161048Z_bd73d8ac] === C3 EXPORT CHUNK (M06_UNetPlusPlus, chunk_size=110) ===
+[2026-12-17T16:12:26.379053+00:00] [c3_20261217T161048Z_bd73d8ac] Exported M06_UNetPlusPlus (328 rows): val={"n_total": 57, "n_orig_valid": 40, "n_both_valid": 37, "n_all3_std": 1, "pct_all3_std_of_orig_valid": 2.5, "n_all3_strict": 1, "n_ecd_std": 15, "n_cv_std": 2, "n_hex_std": 16, "n_num_std": 7, "mean_norm_err_std": 3.398, "mean_dice": 0.7579, "mean_boundary_f1": 0.6882, "mean_matched_f1": 0.6709, "mean_runtime_sec": 0.7748}
+[2026-12-17T16:15:11.169229+00:00] [c3_20261217T161510Z_08fafa7a] Train chunk start: M07_FPN seed=42 start_epoch=1 params=2813699
+[2026-12-17T16:16:26.270861+00:00] [c3_20261217T161625Z_745114f0] Train chunk start: M07_FPN seed=42 start_epoch=3 params=2813699
+[2026-12-17T16:19:14.756108+00:00] [c3_20261217T161914Z_cd2f2b21] Train chunk start: M07_FPN seed=42 start_epoch=9 params=2813699
+[2026-12-17T17:05:30.248114+00:00] [c3_20261217T163046Z_7f87ad2a] Train chunk start: M07_FPN seed=42 start_epoch=15 params=2813699
+[2026-12-17T20:07:27.711932+00:00] [c3_20261217T200726Z_d8173f10] Train chunk start: M07_FPN seed=42 start_epoch=16 params=2813699
+[2026-12-17T20:09:26.126318+00:00] [c3_20261217T200726Z_d8173f10] Finished M07_FPN seed=42 at ep=19, best_ep=13, best_val_dice=0.6430, total_sec=11356.6
+[2026-12-17T20:09:43.150681+00:00] [c3_20261217T200942Z_5e83d315] Train chunk start: M07_FPN seed=101 start_epoch=1 params=2813699
+[2026-12-17T20:12:29.586894+00:00] [c3_20261217T201229Z_fc623a7b] Train chunk start: M07_FPN seed=101 start_epoch=7 params=2813699
+[2026-12-17T21:22:19.244439+00:00] [c3_20261217T212218Z_47b92d38] Train chunk start: M07_FPN seed=101 start_epoch=13 params=2813699
+[2026-12-17T21:25:03.303462+00:00] [c3_20261217T212502Z_9c1f5ed0] Train chunk start: M07_FPN seed=101 start_epoch=17 params=2813699
+[2026-12-17T21:26:07.448499+00:00] [c3_20261217T212502Z_9c1f5ed0] Finished M07_FPN seed=101 at ep=18, best_ep=12, best_val_dice=0.6519, total_sec=4519.8
+[2026-12-17T21:26:19.908779+00:00] [c3_20261217T212619Z_3c2e4e4e] Train chunk start: M07_FPN seed=202 start_epoch=1 params=2813699
+[2026-12-17T21:27:41.354297+00:00] [c3_20261217T212740Z_1bff873b] Train chunk start: M07_FPN seed=202 start_epoch=3 params=2813699
+[2026-12-18T02:16:42.133095+00:00] [c3_20261218T021640Z_e3137516] Train chunk start: M07_FPN seed=202 start_epoch=4 params=2813699
+[2026-12-18T02:19:57.244921+00:00] [c3_20261218T021955Z_e8cf48ff] Train chunk start: M07_FPN seed=202 start_epoch=8 params=2813699
+[2026-12-18T03:33:22.471619+00:00] [c3_20261218T033320Z_d3cf1039] Train chunk start: M07_FPN seed=202 start_epoch=12 params=2813699
+[2026-12-18T03:37:01.365434+00:00] [c3_20261218T033659Z_e5484ef4] Train chunk start: M07_FPN seed=202 start_epoch=16 params=2813699
+[2026-12-18T03:41:41.449917+00:00] [c3_20261218T034139Z_12195cb9] Train chunk start: M07_FPN seed=202 start_epoch=20 params=2813699
+[2026-12-18T03:42:39.501446+00:00] [c3_20261218T034139Z_12195cb9] Finished M07_FPN seed=202 at ep=20, best_ep=20, best_val_dice=0.6446, total_sec=4188.9
+[2026-12-18T03:43:07.154731+00:00] [c3_20261218T034306Z_4c087c65] Train chunk start: M08_LightUNet seed=42 start_epoch=1 params=274659
+[2026-12-18T03:46:10.581827+00:00] [c3_20261218T034607Z_b40ee209] Train chunk start: M08_LightUNet seed=42 start_epoch=4 params=274659
+[2026-12-18T03:49:47.636192+00:00] [c3_20261218T034946Z_d533ee49] Train chunk start: M08_LightUNet seed=42 start_epoch=8 params=274659
+[2026-12-18T03:52:46.445535+00:00] [c3_20261218T035245Z_cf5727b2] Train chunk start: M08_LightUNet seed=42 start_epoch=12 params=274659
+[2026-12-18T03:56:33.730255+00:00] [c3_20261218T035632Z_96ce30f2] Train chunk start: M08_LightUNet seed=42 start_epoch=16 params=274659
+[2026-12-18T04:00:13.286386+00:00] [c3_20261218T040012Z_b8338a7d] Train chunk start: M08_LightUNet seed=42 start_epoch=20 params=274659
+[2026-12-18T04:00:58.793090+00:00] [c3_20261218T040012Z_b8338a7d] Finished M08_LightUNet seed=42 at ep=20, best_ep=20, best_val_dice=0.6527, total_sec=890.9
+[2026-12-18T04:01:21.961231+00:00] [c3_20261218T040121Z_888c2f6c] Train chunk start: M08_LightUNet seed=101 start_epoch=1 params=274659
+[2026-12-18T04:03:54.463426+00:00] [c3_20261218T040353Z_822ef1ba] Train chunk start: M08_LightUNet seed=101 start_epoch=4 params=274659
+[2026-12-18T04:07:11.181363+00:00] [c3_20261218T040708Z_9414d887] Train chunk start: M08_LightUNet seed=101 start_epoch=8 params=274659
+[2026-12-18T04:10:43.690568+00:00] [c3_20261218T041042Z_03b57138] Train chunk start: M08_LightUNet seed=101 start_epoch=11 params=274659
+[2026-12-18T04:14:00.407653+00:00] [c3_20261218T041358Z_d0d7a6e8] Train chunk start: M08_LightUNet seed=101 start_epoch=14 params=274659
+[2026-12-18T04:16:22.046741+00:00] [c3_20261218T041621Z_ef6b7143] Train chunk start: M08_LightUNet seed=101 start_epoch=17 params=274659
+[2026-12-18T04:19:04.203497+00:00] [c3_20261218T041621Z_ef6b7143] Finished M08_LightUNet seed=101 at ep=20, best_ep=20, best_val_dice=0.6972, total_sec=859.9
+[2026-12-18T04:19:32.501621+00:00] [c3_20261218T041931Z_04c6dca6] Train chunk start: M08_LightUNet seed=202 start_epoch=1 params=274659
+[2026-12-18T04:21:16.229477+00:00] [c3_20261218T042115Z_c472e5ec] Train chunk start: M08_LightUNet seed=202 start_epoch=3 params=274659
+[2026-12-18T04:24:55.206651+00:00] [c3_20261218T042453Z_6bd054a4] Train chunk start: M08_LightUNet seed=202 start_epoch=8 params=274659
+[2026-12-18T04:28:38.024246+00:00] [c3_20261218T042836Z_ce43503f] Train chunk start: M08_LightUNet seed=202 start_epoch=13 params=274659
+[2026-12-18T04:32:19.604343+00:00] [c3_20261218T043218Z_a7c96b01] Train chunk start: M08_LightUNet seed=202 start_epoch=18 params=274659
+[2026-12-18T04:33:42.604230+00:00] [c3_20261218T043218Z_a7c96b01] Finished M08_LightUNet seed=202 at ep=20, best_ep=18, best_val_dice=0.6774, total_sec=698.8
+[2026-12-18T04:34:01.621823+00:00] [c3_20261218T043401Z_974abc15] === C3 EXPORT CHUNK (M07_FPN, chunk_size=110) ===
+[2026-12-18T04:35:23.054774+00:00] [c3_20261218T043522Z_a2f9b4a8] === C3 EXPORT CHUNK (M07_FPN, chunk_size=220) ===
+[2026-12-18T04:38:24.924355+00:00] [c3_20261218T043522Z_a2f9b4a8] Exported M07_FPN (328 rows): val={"n_total": 57, "n_orig_valid": 40, "n_both_valid": 40, "n_all3_std": 1, "pct_all3_std_of_orig_valid": 2.5, "n_all3_strict": 1, "n_ecd_std": 13, "n_cv_std": 2, "n_hex_std": 8, "n_num_std": 4, "mean_norm_err_std": 4.7791, "mean_dice": 0.7811, "mean_boundary_f1": 0.6597, "mean_matched_f1": 0.5869, "mean_runtime_sec": 0.8944}
+[2026-12-18T04:39:20.444542+00:00] [c3_20261218T043920Z_518f8900] === C3 EXPORT CHUNK (M08_LightUNet, chunk_size=170) ===
+[2026-12-18T04:43:16.421640+00:00] [c3_20261218T044316Z_f146d14f] === C3 EXPORT CHUNK (M08_LightUNet, chunk_size=170) ===
+[2026-12-18T04:46:00.084195+00:00] [c3_20261218T044316Z_f146d14f] Exported M08_LightUNet (328 rows): val={"n_total": 57, "n_orig_valid": 40, "n_both_valid": 38, "n_all3_std": 1, "pct_all3_std_of_orig_valid": 2.5, "n_all3_strict": 0, "n_ecd_std": 21, "n_cv_std": 3, "n_hex_std": 14, "n_num_std": 8, "mean_norm_err_std": 3.0905, "mean_dice": 0.7618, "mean_boundary_f1": 0.6996, "mean_matched_f1": 0.6927, "mean_runtime_sec": 0.7242}

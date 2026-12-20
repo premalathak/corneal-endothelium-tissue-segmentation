@@ -1,0 +1,80 @@
+{
+  "run_id": "c4_20261219T034251Z_50ce91f4",
+  "model_id": "H04_AttnUNet_BoundaryTopo_TTA",
+  "model_cfg": {
+    "type": "boundary_topo_tta",
+    "arch": "attention_unet",
+    "base_channels": 16,
+    "dropout_p": 0.1,
+    "num_classes": 3,
+    "loss": {
+      "ce_weight": 0.75,
+      "tversky_weight": 1.0,
+      "tversky_alpha": 0.35,
+      "tversky_beta": 0.65,
+      "tversky_gamma": 1.33,
+      "topo_weight": 0.6,
+      "skel_iters": 5
+    },
+    "tta_views": [
+      "id",
+      "hflip",
+      "vflip",
+      "hvflip"
+    ],
+    "uncertainty_method": "3-seed x 4-way TTA (12 forward passes) probability std"
+  },
+  "param_count": 496094,
+  "total_ckpt_bytes": 6112950,
+  "checkpoints": [
+    {
+      "seed": 42,
+      "best_epoch": 20,
+      "best_val_dice": 0.66346,
+      "param_count": 496094,
+      "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\H04_AttnUNet_BoundaryTopo_TTA_seed42_best.pt",
+      "file_size_bytes": 2037562,
+      "sha256": "893faddc0a1f0aeb952dd2a7439f94face4d5aab34c4cd2d03c87fc8afa7117a"
+    },
+    {
+      "seed": 101,
+      "best_epoch": 20,
+      "best_val_dice": 0.66577,
+      "param_count": 496094,
+      "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\H04_AttnUNet_BoundaryTopo_TTA_seed101_best.pt",
+      "file_size_bytes": 2037694,
+      "sha256": "82f264be26f3b75debe216e85442f15c2a6762066cbbb22a56608252c4d396c9"
+    },
+    {
+      "seed": 202,
+      "best_epoch": 13,
+      "best_val_dice": 0.67974,
+      "param_count": 496094,
+      "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\H04_AttnUNet_BoundaryTopo_TTA_seed202_best.pt",
+      "file_size_bytes": 2037694,
+      "sha256": "de876203d75e7a5478a35076c2c046dcc4e43582914cc18a1a3f7f2f16680d6d"
+    }
+  ],
+  "csv_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\tables\\c4_H04_AttnUNet_BoundaryTopo_TTA_train_val_v001.csv",
+  "csv_sha256": "a1d365f16d73510f347eccfc5190e099e7036534ab809dee4b0b9cf0a3663403",
+  "curves_png": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\figures\\c4_H04_AttnUNet_BoundaryTopo_TTA_curves_v001.png",
+  "val_summary": {
+    "n_total": 57,
+    "n_orig_valid": 40,
+    "n_both_valid": 38,
+    "n_all3_std": 2,
+    "pct_all3_std_of_orig_valid": 5.0,
+    "n_all3_strict": 0,
+    "n_ecd_std": 16,
+    "n_cv_std": 3,
+    "n_hex_std": 14,
+    "n_num_std": 7,
+    "mean_norm_err_std": 3.1757,
+    "mean_dice": 0.7618,
+    "mean_boundary_f1": 0.693,
+    "mean_matched_f1": 0.6781,
+    "mean_runtime_sec": 4.4501
+  },
+  "uncertainty_available": true,
+  "uncertainty_method": "3-seed x 4-way TTA (12 forward passes) probability std"
+}

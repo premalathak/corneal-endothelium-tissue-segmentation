@@ -1,0 +1,16 @@
+# C3 Deep Learning Models Configuration v001
+# Research use only. Fair common protocol across all trainable deep models.
+
+protocol_config: "configs\\protocol_v001.yaml"
+
+models:
+  M03_UNet:
+    arch: "unet"
+    base_channels: 16
+    dropout_p: 0.10
+    num_classes: 3
+  M04_ResUNet:
+    arch: "res_unet"
+    base_channels: 16
+    dropout_p: 0.10
+    num_classes: 3

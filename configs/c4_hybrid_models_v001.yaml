@@ -1,0 +1,54 @@
+# C4 Hybrid Models Configuration v001
+# Research use only. Constructed in this project; common training budget & splits.
+
+protocol_config: "configs\\protocol_v001.yaml"
+c3_config: "configs\\c3_deep_models_v003.yaml"
+classical_frozen_config: "configs\\classical_frozen_v001.yaml"
+
+models:
+  H01_Ensemble_Fusion:
+    type: "ensemble_fusion"
+    source_models: ["M04_ResUNet", "M08_LightUNet", "M03_UNet"]
+    weights: [0.33333333, 0.33333333, 0.33333334]
+    uncertainty_method: "3-model (9-ckpt) inter-model + seed probability variance"
+
+  H02_DualHead_ResUNet:
+    type: "dual_head_res_unet"
+    arch: "dual_head_res_unet"
+    base_channels: 16
+    dropout_p: 0.10
+    num_classes: 3
+    dist_loss_weight: 1.0
+    dist_smooth_l1_beta: 0.10
+    seed_int_weight: 0.45
+    seed_dist_weight: 0.55
+    dist_core_threshold: 0.30
+    uncertainty_method: "3-seed ensemble mean class std + predicted distance agreement"
+
+  H03_Deep_RAG_Refinement:
+    type: "deep_rag_refinement"
+    base_deep_model: "M04_ResUNet"
+    ridge_source_model: "M01_Ridge_Watershed"
+    tuning_grid:
+      alpha_ridge: [0.15, 0.25, 0.35]
+      tau_merge: [0.18, 0.26]
+      split_area_factor: [1.75, 2.10]
+    max_merge_area_factor: 1.60
+    uncertainty_method: "Inherited M04_ResUNet 3-seed ensemble uncertainty + per-cell interior probability"
+
+  H04_AttnUNet_BoundaryTopo_TTA:
+    type: "boundary_topo_tta"
+    arch: "attention_unet"
+    base_channels: 16
+    dropout_p: 0.10
+    num_classes: 3
+    loss:
+      ce_weight: 0.75
+      tversky_weight: 1.00
+      tversky_alpha: 0.35
+      tversky_beta: 0.65
+      tversky_gamma: 1.33
+      topo_weight: 0.60
+      skel_iters: 5
+    tta_views: ["id", "hflip", "vflip", "hvflip"]
+    uncertainty_method: "3-seed x 4-way TTA (12 forward passes) probability std"

@@ -1,0 +1,101 @@
+[2026-12-18T05:04:50.021458+00:00] [c4_20261218T050448Z_f2acc23c] === H01 CHUNK (remaining=328, chunk_size=90) ===
+[2026-12-18T05:11:39.379950+00:00] [c4_20261218T051138Z_071eb5ab] === H01 CHUNK (remaining=238, chunk_size=50) ===
+[2026-12-18T05:16:39.708101+00:00] [c4_20261218T051638Z_d12a60ef] === H01 CHUNK (remaining=188, chunk_size=40) ===
+[2026-12-18T05:20:44.897992+00:00] [c4_20261218T052043Z_0e529d44] === H01 CHUNK (remaining=148, chunk_size=40) ===
+[2026-12-18T05:24:41.972896+00:00] [c4_20261218T052440Z_f4824ce4] === H01 CHUNK (remaining=108, chunk_size=40) ===
+[2026-12-18T05:28:18.329478+00:00] [c4_20261218T052817Z_0aa5e991] === H01 CHUNK (remaining=68, chunk_size=34) ===
+[2026-12-18T05:29:59.297855+00:00] [c4_20261218T052959Z_bcd6caa1] === H01 CHUNK (remaining=34, chunk_size=34) ===
+[2026-12-18T05:30:50.164222+00:00] [c4_20261218T052959Z_bcd6caa1] Exported H01_Ensemble_Fusion (328 rows): val={"n_total": 57, "n_orig_valid": 40, "n_both_valid": 38, "n_all3_std": 1, "pct_all3_std_of_orig_valid": 2.5, "n_all3_strict": 0, "n_ecd_std": 19, "n_cv_std": 2, "n_hex_std": 16, "n_num_std": 8, "mean_norm_err_std": 3.0007, "mean_dice": 0.761, "mean_boundary_f1": 0.6986, "mean_matched_f1": 0.6912, "mean_runtime_sec": 1.3893}
+[2026-12-18T05:31:07.797188+00:00] [c4_20261218T053105Z_397e05bf] === H03 VAL TUNING START (12 trials on n=57) ===
+[2026-12-18T05:39:22.667286+00:00] [c4_20261218T053105Z_397e05bf] H03 best params: {'alpha_ridge': 0.35, 'tau_merge': 0.26, 'split_area_factor': 2.1} | summary={'trial_idx': 12, 'alpha_ridge': 0.35, 'tau_merge': 0.26, 'split_area_factor': 2.1, 'max_merge_area_factor': 1.6, 'n_total': 57, 'n_orig_valid': 40, 'n_both_valid': 37, 'n_all3_std': 0, 'pct_all3_std_of_orig_valid': 0.0, 'n_all3_strict': 0, 'n_ecd_std': 25, 'n_cv_std': 2, 'n_hex_std': 14, 'n_num_std': 8, 'mean_norm_err_std': 2.4817, 'mean_dice': 0.7593, 'mean_boundary_f1': 0.7, 'mean_matched_f1': 0.715, 'mean_runtime_sec': 1.256}
+[2026-12-18T05:40:22.847245+00:00] [c4_20261218T054022Z_3cd87f23] === H03 EXPORT CHUNK (remaining=328, chunk_size=60) ===
+[2026-12-18T05:46:07.615723+00:00] [c4_20261218T054606Z_c700e081] === H03 EXPORT CHUNK (remaining=268, chunk_size=45) ===
+[2026-12-18T05:48:26.526927+00:00] [c4_20261218T054826Z_f58c51b7] === H03 EXPORT CHUNK (remaining=223, chunk_size=60) ===
+[2026-12-18T05:49:41.380526+00:00] [c4_20261218T054941Z_e8f801d6] === H03 EXPORT CHUNK (remaining=163, chunk_size=85) ===
+[2026-12-18T05:52:36.605455+00:00] [c4_20261218T055235Z_537c1ecb] === H03 EXPORT CHUNK (remaining=78, chunk_size=40) ===
+[2026-12-18T05:56:40.992658+00:00] [c4_20261218T055640Z_5c9284e1] === H03 EXPORT CHUNK (remaining=38, chunk_size=38) ===
+[2026-12-18T06:00:14.906694+00:00] [c4_20261218T055640Z_5c9284e1] Exported H03_Deep_RAG_Refinement (328 rows): val={"n_total": 57, "n_orig_valid": 40, "n_both_valid": 37, "n_all3_std": 0, "pct_all3_std_of_orig_valid": 0.0, "n_all3_strict": 0, "n_ecd_std": 25, "n_cv_std": 2, "n_hex_std": 14, "n_num_std": 8, "mean_norm_err_std": 2.4817, "mean_dice": 0.7593, "mean_boundary_f1": 0.7, "mean_matched_f1": 0.715, "mean_runtime_sec": 4.7453}
+[2026-12-18T06:01:08.523243+00:00] [c4_20261218T060106Z_b9f51f42] Train chunk start: H02_DualHead_ResUNet seed=42 start_epoch=1 params=516996
+[2026-12-18T06:05:38.093439+00:00] [c4_20261218T060537Z_ed80a119] Train chunk start: H02_DualHead_ResUNet seed=42 start_epoch=3 params=516996
+[2026-12-18T06:07:32.536863+00:00] [c4_20261218T060731Z_ea5b1802] Train chunk start: H02_DualHead_ResUNet seed=42 start_epoch=5 params=516996
+[2026-12-18T06:16:22.870312+00:00] [c4_20261218T061621Z_24a39912] Train chunk start: H02_DualHead_ResUNet seed=42 start_epoch=8 params=516996
+[2026-12-18T06:18:15.915342+00:00] [c4_20261218T061815Z_59b348f9] Train chunk start: H02_DualHead_ResUNet seed=42 start_epoch=10 params=516996
+[2026-12-18T06:41:42.534928+00:00] [c4_20261218T064141Z_be3c1f45] Train chunk start: H02_DualHead_ResUNet seed=42 start_epoch=13 params=516996
+[2026-12-18T06:44:18.095438+00:00] [c4_20261218T064417Z_3d6123b1] Train chunk start: H02_DualHead_ResUNet seed=42 start_epoch=16 params=516996
+[2026-12-18T06:51:31.978512+00:00] [c4_20261218T065130Z_ef03edf3] Train chunk start: H02_DualHead_ResUNet seed=42 start_epoch=18 params=516996
+[2026-12-18T06:53:32.683719+00:00] [c4_20261218T065331Z_13dc90c3] Train chunk start: H02_DualHead_ResUNet seed=42 start_epoch=20 params=516996
+[2026-12-18T06:54:23.888882+00:00] [c4_20261218T065331Z_13dc90c3] Finished H02_DualHead_ResUNet seed=42 at ep=20, best_ep=20, best_val_dice=0.6659, total_sec=1130.5
+[2026-12-18T06:54:40.745468+00:00] [c4_20261218T065440Z_85715691] Train chunk start: H02_DualHead_ResUNet seed=101 start_epoch=1 params=516996
+[2026-12-18T06:58:35.150816+00:00] [c4_20261218T065833Z_2999842a] Train chunk start: H02_DualHead_ResUNet seed=101 start_epoch=3 params=516996
+[2026-12-18T07:01:23.130129+00:00] [c4_20261218T070122Z_656ec2d1] Train chunk start: H02_DualHead_ResUNet seed=101 start_epoch=4 params=516996
+[2026-12-18T07:04:17.033992+00:00] [c4_20261218T070416Z_3a81630a] Train chunk start: H02_DualHead_ResUNet seed=101 start_epoch=7 params=516996
+[2026-12-18T07:06:39.995193+00:00] [c4_20261218T070639Z_b2482166] Train chunk start: H02_DualHead_ResUNet seed=101 start_epoch=9 params=516996
+[2026-12-18T07:09:32.352066+00:00] [c4_20261218T070931Z_93cd2d6e] Train chunk start: H02_DualHead_ResUNet seed=101 start_epoch=12 params=516996
+[2026-12-18T07:12:46.759093+00:00] [c4_20261218T071246Z_d87b9f07] Train chunk start: H02_DualHead_ResUNet seed=101 start_epoch=14 params=516996
+[2026-12-18T07:15:22.524389+00:00] [c4_20261218T071521Z_9bb2120a] Train chunk start: H02_DualHead_ResUNet seed=101 start_epoch=17 params=516996
+[2026-12-18T07:17:13.648484+00:00] [c4_20261218T071712Z_7d900daa] Train chunk start: H02_DualHead_ResUNet seed=101 start_epoch=19 params=516996
+[2026-12-18T07:18:47.198444+00:00] [c4_20261218T071712Z_7d900daa] Finished H02_DualHead_ResUNet seed=101 at ep=20, best_ep=20, best_val_dice=0.6979, total_sec=1237.0
+[2026-12-18T07:19:04.838222+00:00] [c4_20261218T071904Z_92396167] Train chunk start: H02_DualHead_ResUNet seed=202 start_epoch=1 params=516996
+[2026-12-18T07:21:36.844597+00:00] [c4_20261218T072136Z_d58c2d7c] Train chunk start: H02_DualHead_ResUNet seed=202 start_epoch=4 params=516996
+[2026-12-18T08:24:41.937608+00:00] [c4_20261218T082440Z_64f89bc5] Train chunk start: H02_DualHead_ResUNet seed=202 start_epoch=5 params=516996
+[2026-12-18T08:26:48.042142+00:00] [c4_20261218T082647Z_299ab8a0] Train chunk start: H02_DualHead_ResUNet seed=202 start_epoch=7 params=516996
+[2026-12-18T08:29:45.412239+00:00] [c4_20261218T082944Z_e355c05b] Train chunk start: H02_DualHead_ResUNet seed=202 start_epoch=10 params=516996
+[2026-12-18T08:32:41.621399+00:00] [c4_20261218T083240Z_0ecccc6d] Train chunk start: H02_DualHead_ResUNet seed=202 start_epoch=13 params=516996
+[2026-12-18T08:46:35.859679+00:00] [c4_20261218T084635Z_371d56c9] Train chunk start: H02_DualHead_ResUNet seed=202 start_epoch=16 params=516996
+[2026-12-18T08:48:26.275162+00:00] [c4_20261218T084825Z_659f443b] Train chunk start: H02_DualHead_ResUNet seed=202 start_epoch=18 params=516996
+[2026-12-18T08:50:41.760949+00:00] [c4_20261218T084825Z_659f443b] Finished H02_DualHead_ResUNet seed=202 at ep=20, best_ep=18, best_val_dice=0.6860, total_sec=1640.9
+[2026-12-18T08:50:59.017795+00:00] [c4_20261218T085058Z_60c35719] === C4 EXPORT CHUNK (H02_DualHead_ResUNet, chunk_size=110) ===
+[2026-12-18T09:03:09.037430+00:00] [c4_20261218T090308Z_ff7a129c] === C4 EXPORT CHUNK (H02_DualHead_ResUNet, chunk_size=110) ===
+[2026-12-18T09:04:57.164177+00:00] [c4_20261218T090457Z_95dbb944] === C4 EXPORT CHUNK (H02_DualHead_ResUNet, chunk_size=110) ===
+[2026-12-18T09:06:25.435496+00:00] [c4_20261218T090457Z_95dbb944] Exported H02_DualHead_ResUNet (328 rows): val={"n_total": 57, "n_orig_valid": 40, "n_both_valid": 38, "n_all3_std": 0, "pct_all3_std_of_orig_valid": 0.0, "n_all3_strict": 0, "n_ecd_std": 15, "n_cv_std": 3, "n_hex_std": 14, "n_num_std": 6, "mean_norm_err_std": 3.1292, "mean_dice": 0.7586, "mean_boundary_f1": 0.69, "mean_matched_f1": 0.6539, "mean_runtime_sec": 0.6253}
+[2026-12-18T09:06:43.916101+00:00] [c4_20261218T090643Z_e81fccf5] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=42 start_epoch=1 params=496094
+[2026-12-18T09:25:12.771626+00:00] [c4_20261218T092511Z_99f8f872] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=42 start_epoch=1 params=496094
+[2026-12-18T09:26:22.917150+00:00] [c4_20261218T092622Z_c309b286] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=42 start_epoch=2 params=496094
+[2026-12-18T09:29:05.619729+00:00] [c4_20261218T092905Z_9f0bc360] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=42 start_epoch=5 params=496094
+[2026-12-18T09:41:28.308646+00:00] [c4_20261218T094127Z_a28cda2d] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=42 start_epoch=6 params=496094
+[2026-12-18T09:44:02.829102+00:00] [c4_20261218T094401Z_b0def3a0] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=42 start_epoch=8 params=496094
+[2026-12-18T09:46:26.344250+00:00] [c4_20261218T094625Z_fca7e0b7] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=42 start_epoch=10 params=496094
+[2026-12-18T09:48:48.209775+00:00] [c4_20261218T094847Z_a341c09f] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=42 start_epoch=12 params=496094
+[2026-12-18T09:59:40.969376+00:00] [c4_20261218T095940Z_31f96e05] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=42 start_epoch=12 params=496094
+[2026-12-18T10:01:39.085657+00:00] [c4_20261218T100138Z_621e8805] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=42 start_epoch=14 params=496094
+[2026-12-18T10:04:26.399744+00:00] [c4_20261218T100425Z_243f0483] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=42 start_epoch=17 params=496094
+[2026-12-18T10:19:51.390470+00:00] [c4_20261218T101950Z_3915c76a] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=42 start_epoch=17 params=496094
+[2026-12-18T10:22:01.838160+00:00] [c4_20261218T102201Z_91da13e2] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=42 start_epoch=19 params=496094
+[2026-12-18T10:23:53.934918+00:00] [c4_20261218T102201Z_91da13e2] Finished H04_AttnUNet_BoundaryTopo_TTA seed=42 at ep=20, best_ep=20, best_val_dice=0.6635, total_sec=1735.5
+[2026-12-18T10:24:12.941550+00:00] [c4_20261218T102412Z_7528ae78] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=101 start_epoch=1 params=496094
+[2026-12-18T10:45:31.435089+00:00] [c4_20261218T104529Z_371fc9ac] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=101 start_epoch=3 params=496094
+[2026-12-18T10:47:41.382594+00:00] [c4_20261218T104740Z_60621cb2] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=101 start_epoch=5 params=496094
+[2026-12-18T10:50:36.164558+00:00] [c4_20261218T105035Z_c412f47a] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=101 start_epoch=8 params=496094
+[2026-12-18T11:01:12.753553+00:00] [c4_20261218T110111Z_b74fe8d9] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=101 start_epoch=8 params=496094
+[2026-12-18T11:03:24.817075+00:00] [c4_20261218T110324Z_829089c0] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=101 start_epoch=10 params=496094
+[2026-12-18T11:05:51.014959+00:00] [c4_20261218T110550Z_85879386] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=101 start_epoch=12 params=496094
+[2026-12-18T11:08:17.031206+00:00] [c4_20261218T110816Z_4534be5b] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=101 start_epoch=14 params=496094
+[2026-12-18T11:35:27.923579+00:00] [c4_20261218T113527Z_42820203] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=101 start_epoch=14 params=496094
+[2026-12-18T11:37:23.355922+00:00] [c4_20261218T113722Z_fc4d5ee9] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=101 start_epoch=16 params=496094
+[2026-12-18T11:40:02.188812+00:00] [c4_20261218T114001Z_5f57b006] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=101 start_epoch=19 params=496094
+[2026-12-18T12:08:49.219123+00:00] [c4_20261218T120848Z_4455993c] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=101 start_epoch=19 params=496094
+[2026-12-18T12:10:38.633232+00:00] [c4_20261218T120848Z_4455993c] Finished H04_AttnUNet_BoundaryTopo_TTA seed=101 at ep=20, best_ep=20, best_val_dice=0.6658, total_sec=1026.1
+[2026-12-18T12:10:57.933132+00:00] [c4_20261218T121057Z_fdfc4b99] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=202 start_epoch=1 params=496094
+[2026-12-18T12:13:15.269144+00:00] [c4_20261218T121314Z_2572ed80] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=202 start_epoch=3 params=496094
+[2026-12-18T13:16:17.740930+00:00] [c4_20261218T131616Z_c2caa71e] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=202 start_epoch=3 params=496094
+[2026-12-18T13:18:57.622632+00:00] [c4_20261218T131856Z_63ce424e] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=202 start_epoch=5 params=496094
+[2026-12-18T13:21:28.615255+00:00] [c4_20261218T132127Z_ee7146ca] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=202 start_epoch=7 params=496094
+[2026-12-18T13:24:09.041930+00:00] [c4_20261218T132408Z_319718cc] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=202 start_epoch=9 params=496094
+[2026-12-18T14:10:06.423941+00:00] [c4_20261218T141005Z_8b0a7705] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=202 start_epoch=11 params=496094
+[2026-12-18T14:12:42.506431+00:00] [c4_20261218T141241Z_54144574] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=202 start_epoch=13 params=496094
+[2026-12-18T16:02:18.592455+00:00] [c4_20261218T160217Z_a05eba88] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=202 start_epoch=15 params=496094
+[2026-12-18T16:04:37.172433+00:00] [c4_20261218T160436Z_fba4bff0] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=202 start_epoch=17 params=496094
+[2026-12-18T16:07:07.227716+00:00] [c4_20261218T160706Z_959eb98c] Train chunk start: H04_AttnUNet_BoundaryTopo_TTA seed=202 start_epoch=19 params=496094
+[2026-12-18T16:08:07.448339+00:00] [c4_20261218T160706Z_959eb98c] Finished H04_AttnUNet_BoundaryTopo_TTA seed=202 at ep=19, best_ep=13, best_val_dice=0.6797, total_sec=1172.1
+[2026-12-18T16:08:32.003933+00:00] [c4_20261218T160831Z_14af7bec] === C4 EXPORT CHUNK (H04_AttnUNet_BoundaryTopo_TTA, chunk_size=45) ===
+[2026-12-18T16:22:46.170662+00:00] [c4_20261218T162245Z_37a37c2b] === C4 EXPORT CHUNK (H04_AttnUNet_BoundaryTopo_TTA, chunk_size=30) ===
+[2026-12-18T16:25:52.369988+00:00] [c4_20261218T162551Z_80265c85] === C4 EXPORT CHUNK (H04_AttnUNet_BoundaryTopo_TTA, chunk_size=30) ===
+[2026-12-19T01:43:44.769752+00:00] [c4_20261219T014344Z_2fc58c7d] === C4 EXPORT CHUNK (H04_AttnUNet_BoundaryTopo_TTA, chunk_size=30) ===
+[2026-12-19T03:17:36.411099+00:00] [c4_20261219T031735Z_7ddbe745] === C4 EXPORT CHUNK (H04_AttnUNet_BoundaryTopo_TTA, chunk_size=30) ===
+[2026-12-19T03:28:44.436523+00:00] [c4_20261219T032844Z_4d3344d8] === C4 EXPORT CHUNK (H04_AttnUNet_BoundaryTopo_TTA, chunk_size=25) ===
+[2026-12-19T03:31:25.772282+00:00] [c4_20261219T033125Z_0517bc0c] === C4 EXPORT CHUNK (H04_AttnUNet_BoundaryTopo_TTA, chunk_size=25) ===
+[2026-12-19T03:33:59.002574+00:00] [c4_20261219T033358Z_174cab5f] === C4 EXPORT CHUNK (H04_AttnUNet_BoundaryTopo_TTA, chunk_size=26) ===
+[2026-12-19T03:36:07.402234+00:00] [c4_20261219T033607Z_ee4f5a80] === C4 EXPORT CHUNK (H04_AttnUNet_BoundaryTopo_TTA, chunk_size=34) ===
+[2026-12-19T03:39:09.328445+00:00] [c4_20261219T033908Z_94d0bf4f] === C4 EXPORT CHUNK (H04_AttnUNet_BoundaryTopo_TTA, chunk_size=33) ===
+[2026-12-19T03:42:51.539393+00:00] [c4_20261219T034251Z_50ce91f4] === C4 EXPORT CHUNK (H04_AttnUNet_BoundaryTopo_TTA, chunk_size=33) ===
+[2026-12-19T03:45:16.890218+00:00] [c4_20261219T034251Z_50ce91f4] Exported H04_AttnUNet_BoundaryTopo_TTA (328 rows): val={"n_total": 57, "n_orig_valid": 40, "n_both_valid": 38, "n_all3_std": 2, "pct_all3_std_of_orig_valid": 5.0, "n_all3_strict": 0, "n_ecd_std": 16, "n_cv_std": 3, "n_hex_std": 14, "n_num_std": 7, "mean_norm_err_std": 3.1757, "mean_dice": 0.7618, "mean_boundary_f1": 0.693, "mean_matched_f1": 0.6781, "mean_runtime_sec": 4.4501}

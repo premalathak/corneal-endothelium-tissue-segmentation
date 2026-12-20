@@ -1,0 +1,70 @@
+{
+  "run_id": "c4_20261218T090457Z_95dbb944",
+  "model_id": "H02_DualHead_ResUNet",
+  "model_cfg": {
+    "type": "dual_head_res_unet",
+    "arch": "dual_head_res_unet",
+    "base_channels": 16,
+    "dropout_p": 0.1,
+    "num_classes": 3,
+    "dist_loss_weight": 1.0,
+    "dist_smooth_l1_beta": 0.1,
+    "seed_int_weight": 0.45,
+    "seed_dist_weight": 0.55,
+    "dist_core_threshold": 0.3,
+    "uncertainty_method": "3-seed ensemble mean class std + predicted distance agreement"
+  },
+  "param_count": 516996,
+  "total_ckpt_bytes": 6326925,
+  "checkpoints": [
+    {
+      "seed": 42,
+      "best_epoch": 20,
+      "best_val_dice": 0.66586,
+      "param_count": 516996,
+      "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\H02_DualHead_ResUNet_seed42_best.pt",
+      "file_size_bytes": 2108905,
+      "sha256": "6f29337722dd054f94a0965d2e2a39c60feedb9cf585933c33e8fe63a8e0590b"
+    },
+    {
+      "seed": 101,
+      "best_epoch": 20,
+      "best_val_dice": 0.69795,
+      "param_count": 516996,
+      "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\H02_DualHead_ResUNet_seed101_best.pt",
+      "file_size_bytes": 2109010,
+      "sha256": "df32f09a90ba088c92de0e7b5bccb462881004e033b952c71066f0a345d48fc5"
+    },
+    {
+      "seed": 202,
+      "best_epoch": 18,
+      "best_val_dice": 0.68596,
+      "param_count": 516996,
+      "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\H02_DualHead_ResUNet_seed202_best.pt",
+      "file_size_bytes": 2109010,
+      "sha256": "4cc95e652a16f20168315027969cd14bc537591aaf610c220555f8dd2b56469f"
+    }
+  ],
+  "csv_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\tables\\c4_H02_DualHead_ResUNet_train_val_v001.csv",
+  "csv_sha256": "e2eddb3b81c1b06fa0c01545c2dd2eb57eeac1b64de240ba7d33e827cb48715e",
+  "curves_png": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\figures\\c4_H02_DualHead_ResUNet_curves_v001.png",
+  "val_summary": {
+    "n_total": 57,
+    "n_orig_valid": 40,
+    "n_both_valid": 38,
+    "n_all3_std": 0,
+    "pct_all3_std_of_orig_valid": 0.0,
+    "n_all3_strict": 0,
+    "n_ecd_std": 15,
+    "n_cv_std": 3,
+    "n_hex_std": 14,
+    "n_num_std": 6,
+    "mean_norm_err_std": 3.1292,
+    "mean_dice": 0.7586,
+    "mean_boundary_f1": 0.69,
+    "mean_matched_f1": 0.6539,
+    "mean_runtime_sec": 0.6253
+  },
+  "uncertainty_available": true,
+  "uncertainty_method": "3-seed ensemble mean class std + predicted distance agreement"
+}
