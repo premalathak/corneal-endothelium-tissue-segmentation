@@ -1,0 +1,63 @@
+{
+  "run_id": "c3_20261217T124621Z_2a30a0c3",
+  "model_id": "M05_AttentionUNet",
+  "model_cfg": {
+    "arch": "attention_unet",
+    "base_channels": 16,
+    "dropout_p": 0.1,
+    "num_classes": 3
+  },
+  "param_count": 496094,
+  "total_ckpt_bytes": 6105126,
+  "checkpoints": [
+    {
+      "seed": 42,
+      "best_epoch": 20,
+      "best_val_dice": 0.64273,
+      "param_count": 496094,
+      "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M05_AttentionUNet_seed42_best.pt",
+      "file_size_bytes": 2034954,
+      "sha256": "7976c8c4a8fa9b3ef9080111cc72da5cefe0616b3880da522a3809c8e5f2ffa1"
+    },
+    {
+      "seed": 101,
+      "best_epoch": 20,
+      "best_val_dice": 0.66078,
+      "param_count": 496094,
+      "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M05_AttentionUNet_seed101_best.pt",
+      "file_size_bytes": 2035086,
+      "sha256": "ab7479cf9a0ad42eafd2eae2c71d5bb0e3a072cdc8a423d09d1d71c871d34c00"
+    },
+    {
+      "seed": 202,
+      "best_epoch": 18,
+      "best_val_dice": 0.6612,
+      "param_count": 496094,
+      "file_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\models\\M05_AttentionUNet_seed202_best.pt",
+      "file_size_bytes": 2035086,
+      "sha256": "6482ae60369e05afb272fa2ed28148ff68ac5dffa9c2fb08feda138fc2a678b2"
+    }
+  ],
+  "csv_path": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\tables\\c3_M05_AttentionUNet_train_val_v001.csv",
+  "csv_sha256": "dd30df3653b3864237ef5542d63a29dc2cc861af1d98f416c0ec87bd3e34ce0e",
+  "curves_png": "D:\\Sankara Eye Hospital\\Corneal_Model_Comparison\\outputs\\figures\\c3_M05_AttentionUNet_curves_v001.png",
+  "val_summary": {
+    "n_total": 57,
+    "n_orig_valid": 40,
+    "n_both_valid": 38,
+    "n_all3_std": 0,
+    "pct_all3_std_of_orig_valid": 0.0,
+    "n_all3_strict": 0,
+    "n_ecd_std": 18,
+    "n_cv_std": 0,
+    "n_hex_std": 12,
+    "n_num_std": 4,
+    "mean_norm_err_std": 4.1359,
+    "mean_dice": 0.7594,
+    "mean_boundary_f1": 0.6788,
+    "mean_matched_f1": 0.6398,
+    "mean_runtime_sec": 0.9791
+  },
+  "uncertainty_available": true,
+  "uncertainty_method": "3-seed ensemble mean class std + per-cell mean interior probability"
+}
