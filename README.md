@@ -12,8 +12,6 @@ evaluation protocol.
   (ECD), coefficient of variation of cell area (CV) and hexagonality (HEX),
   compared against ground-truth annotations.
 - **Cell-level explainability** to show where and why models succeed or fail.
-- **External (cross-dataset) validation** of the best model, frozen and
-  evaluated zero-shot on an independent dataset.
 - **Best model:** M04_ResUNet (3-seed ensemble).
 
 ## Pipeline
@@ -28,13 +26,8 @@ evaluation protocol.
 ## Repository structure
 - `src/` model definitions, training and evaluation code
 - `models/` trained weights (if shared)
-- `notebooks/` analysis and external-validation notebooks
-- `results/` metric tables and figures
-
-## Data
-Images come from Sankara Eye Hospital. Patient data is not distributed here;
-see the data section for access details. The external validation set is
-described in the paper.
+- `tests/` analysis and external-validation notebooks
+- `outputs/` metric tables and figures
 
 ## Results
 <!-- Add final table after the paper's numbers are confirmed -->
